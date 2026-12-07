@@ -1,0 +1,2411 @@
+{
+ "vowels": [
+  {
+   "id": "u1",
+   "g": "அ",
+   "roman": "a",
+   "sound": "short a",
+   "sign": "",
+   "example": "அணில்",
+   "exEn": "squirrel"
+  },
+  {
+   "id": "u2",
+   "g": "ஆ",
+   "roman": "aa",
+   "sound": "long aa",
+   "sign": "ா",
+   "example": "ஆடு",
+   "exEn": "goat"
+  },
+  {
+   "id": "u3",
+   "g": "இ",
+   "roman": "i",
+   "sound": "short i",
+   "sign": "ி",
+   "example": "இலை",
+   "exEn": "leaf"
+  },
+  {
+   "id": "u4",
+   "g": "ஈ",
+   "roman": "ee",
+   "sound": "long ee",
+   "sign": "ீ",
+   "example": "ஈ",
+   "exEn": "fly"
+  },
+  {
+   "id": "u5",
+   "g": "உ",
+   "roman": "u",
+   "sound": "short u",
+   "sign": "ு",
+   "example": "உரல்",
+   "exEn": "grinding stone"
+  },
+  {
+   "id": "u6",
+   "g": "ஊ",
+   "roman": "oo",
+   "sound": "long oo",
+   "sign": "ூ",
+   "example": "ஊஞ்சல்",
+   "exEn": "swing"
+  },
+  {
+   "id": "u7",
+   "g": "எ",
+   "roman": "e",
+   "sound": "short e",
+   "sign": "ெ",
+   "example": "எலி",
+   "exEn": "mouse"
+  },
+  {
+   "id": "u8",
+   "g": "ஏ",
+   "roman": "ae",
+   "sound": "long ae",
+   "sign": "ே",
+   "example": "ஏணி",
+   "exEn": "ladder"
+  },
+  {
+   "id": "u9",
+   "g": "ஐ",
+   "roman": "ai",
+   "sound": "ai",
+   "sign": "ை",
+   "example": "ஐந்து",
+   "exEn": "five"
+  },
+  {
+   "id": "u10",
+   "g": "ஒ",
+   "roman": "o",
+   "sound": "short o",
+   "sign": "ொ",
+   "example": "ஒட்டகம்",
+   "exEn": "camel"
+  },
+  {
+   "id": "u11",
+   "g": "ஓ",
+   "roman": "oa",
+   "sound": "long oa",
+   "sign": "ோ",
+   "example": "ஓடம்",
+   "exEn": "boat"
+  },
+  {
+   "id": "u12",
+   "g": "ஔ",
+   "roman": "au",
+   "sound": "au",
+   "sign": "ௌ",
+   "example": "ஔவையார்",
+   "exEn": "Auvaiyar (poet)"
+  }
+ ],
+ "consonants": [
+  {
+   "id": "m1",
+   "g": "க்",
+   "base": "க",
+   "roman": "k",
+   "group": "hard"
+  },
+  {
+   "id": "m2",
+   "g": "ங்",
+   "base": "ங",
+   "roman": "ng",
+   "group": "soft"
+  },
+  {
+   "id": "m3",
+   "g": "ச்",
+   "base": "ச",
+   "roman": "ch",
+   "group": "hard"
+  },
+  {
+   "id": "m4",
+   "g": "ஞ்",
+   "base": "ஞ",
+   "roman": "nj",
+   "group": "soft"
+  },
+  {
+   "id": "m5",
+   "g": "ட்",
+   "base": "ட",
+   "roman": "t",
+   "group": "hard"
+  },
+  {
+   "id": "m6",
+   "g": "ண்",
+   "base": "ண",
+   "roman": "N",
+   "group": "soft"
+  },
+  {
+   "id": "m7",
+   "g": "த்",
+   "base": "த",
+   "roman": "th",
+   "group": "hard"
+  },
+  {
+   "id": "m8",
+   "g": "ந்",
+   "base": "ந",
+   "roman": "n",
+   "group": "soft"
+  },
+  {
+   "id": "m9",
+   "g": "ப்",
+   "base": "ப",
+   "roman": "p",
+   "group": "hard"
+  },
+  {
+   "id": "m10",
+   "g": "ம்",
+   "base": "ம",
+   "roman": "m",
+   "group": "soft"
+  },
+  {
+   "id": "m11",
+   "g": "ய்",
+   "base": "ய",
+   "roman": "y",
+   "group": "medium"
+  },
+  {
+   "id": "m12",
+   "g": "ர்",
+   "base": "ர",
+   "roman": "r",
+   "group": "medium"
+  },
+  {
+   "id": "m13",
+   "g": "ல்",
+   "base": "ல",
+   "roman": "l",
+   "group": "medium"
+  },
+  {
+   "id": "m14",
+   "g": "வ்",
+   "base": "வ",
+   "roman": "v",
+   "group": "medium"
+  },
+  {
+   "id": "m15",
+   "g": "ழ்",
+   "base": "ழ",
+   "roman": "zh",
+   "group": "medium"
+  },
+  {
+   "id": "m16",
+   "g": "ள்",
+   "base": "ள",
+   "roman": "L",
+   "group": "medium"
+  },
+  {
+   "id": "m17",
+   "g": "ற்",
+   "base": "ற",
+   "roman": "tr",
+   "group": "hard"
+  },
+  {
+   "id": "m18",
+   "g": "ன்",
+   "base": "ன",
+   "roman": "n",
+   "group": "soft"
+  }
+ ],
+ "combos": [
+  {
+   "id": "cm1-1",
+   "g": "க",
+   "roman": "ka",
+   "con": "m1",
+   "vowel": "u1",
+   "conG": "க்",
+   "vowelG": "அ",
+   "note": "க் + அ"
+  },
+  {
+   "id": "cm1-2",
+   "g": "கா",
+   "roman": "kaa",
+   "con": "m1",
+   "vowel": "u2",
+   "conG": "க்",
+   "vowelG": "ஆ",
+   "note": "க் + ஆ"
+  },
+  {
+   "id": "cm1-3",
+   "g": "கி",
+   "roman": "ki",
+   "con": "m1",
+   "vowel": "u3",
+   "conG": "க்",
+   "vowelG": "இ",
+   "note": "க் + இ"
+  },
+  {
+   "id": "cm1-4",
+   "g": "கீ",
+   "roman": "kee",
+   "con": "m1",
+   "vowel": "u4",
+   "conG": "க்",
+   "vowelG": "ஈ",
+   "note": "க் + ஈ"
+  },
+  {
+   "id": "cm1-5",
+   "g": "கு",
+   "roman": "ku",
+   "con": "m1",
+   "vowel": "u5",
+   "conG": "க்",
+   "vowelG": "உ",
+   "note": "க் + உ"
+  },
+  {
+   "id": "cm1-6",
+   "g": "கூ",
+   "roman": "koo",
+   "con": "m1",
+   "vowel": "u6",
+   "conG": "க்",
+   "vowelG": "ஊ",
+   "note": "க் + ஊ"
+  },
+  {
+   "id": "cm1-7",
+   "g": "கெ",
+   "roman": "ke",
+   "con": "m1",
+   "vowel": "u7",
+   "conG": "க்",
+   "vowelG": "எ",
+   "note": "க் + எ"
+  },
+  {
+   "id": "cm1-8",
+   "g": "கே",
+   "roman": "kae",
+   "con": "m1",
+   "vowel": "u8",
+   "conG": "க்",
+   "vowelG": "ஏ",
+   "note": "க் + ஏ"
+  },
+  {
+   "id": "cm1-9",
+   "g": "கை",
+   "roman": "kai",
+   "con": "m1",
+   "vowel": "u9",
+   "conG": "க்",
+   "vowelG": "ஐ",
+   "note": "க் + ஐ"
+  },
+  {
+   "id": "cm1-10",
+   "g": "கொ",
+   "roman": "ko",
+   "con": "m1",
+   "vowel": "u10",
+   "conG": "க்",
+   "vowelG": "ஒ",
+   "note": "க் + ஒ"
+  },
+  {
+   "id": "cm1-11",
+   "g": "கோ",
+   "roman": "koa",
+   "con": "m1",
+   "vowel": "u11",
+   "conG": "க்",
+   "vowelG": "ஓ",
+   "note": "க் + ஓ"
+  },
+  {
+   "id": "cm1-12",
+   "g": "கௌ",
+   "roman": "kau",
+   "con": "m1",
+   "vowel": "u12",
+   "conG": "க்",
+   "vowelG": "ஔ",
+   "note": "க் + ஔ"
+  },
+  {
+   "id": "cm2-1",
+   "g": "ங",
+   "roman": "nga",
+   "con": "m2",
+   "vowel": "u1",
+   "conG": "ங்",
+   "vowelG": "அ",
+   "note": "ங் + அ"
+  },
+  {
+   "id": "cm2-2",
+   "g": "ஙா",
+   "roman": "ngaa",
+   "con": "m2",
+   "vowel": "u2",
+   "conG": "ங்",
+   "vowelG": "ஆ",
+   "note": "ங் + ஆ"
+  },
+  {
+   "id": "cm2-3",
+   "g": "ஙி",
+   "roman": "ngi",
+   "con": "m2",
+   "vowel": "u3",
+   "conG": "ங்",
+   "vowelG": "இ",
+   "note": "ங் + இ"
+  },
+  {
+   "id": "cm2-4",
+   "g": "ஙீ",
+   "roman": "ngee",
+   "con": "m2",
+   "vowel": "u4",
+   "conG": "ங்",
+   "vowelG": "ஈ",
+   "note": "ங் + ஈ"
+  },
+  {
+   "id": "cm2-5",
+   "g": "ஙு",
+   "roman": "ngu",
+   "con": "m2",
+   "vowel": "u5",
+   "conG": "ங்",
+   "vowelG": "உ",
+   "note": "ங் + உ"
+  },
+  {
+   "id": "cm2-6",
+   "g": "ஙூ",
+   "roman": "ngoo",
+   "con": "m2",
+   "vowel": "u6",
+   "conG": "ங்",
+   "vowelG": "ஊ",
+   "note": "ங் + ஊ"
+  },
+  {
+   "id": "cm2-7",
+   "g": "ஙெ",
+   "roman": "nge",
+   "con": "m2",
+   "vowel": "u7",
+   "conG": "ங்",
+   "vowelG": "எ",
+   "note": "ங் + எ"
+  },
+  {
+   "id": "cm2-8",
+   "g": "ஙே",
+   "roman": "ngae",
+   "con": "m2",
+   "vowel": "u8",
+   "conG": "ங்",
+   "vowelG": "ஏ",
+   "note": "ங் + ஏ"
+  },
+  {
+   "id": "cm2-9",
+   "g": "ஙை",
+   "roman": "ngai",
+   "con": "m2",
+   "vowel": "u9",
+   "conG": "ங்",
+   "vowelG": "ஐ",
+   "note": "ங் + ஐ"
+  },
+  {
+   "id": "cm2-10",
+   "g": "ஙொ",
+   "roman": "ngo",
+   "con": "m2",
+   "vowel": "u10",
+   "conG": "ங்",
+   "vowelG": "ஒ",
+   "note": "ங் + ஒ"
+  },
+  {
+   "id": "cm2-11",
+   "g": "ஙோ",
+   "roman": "ngoa",
+   "con": "m2",
+   "vowel": "u11",
+   "conG": "ங்",
+   "vowelG": "ஓ",
+   "note": "ங் + ஓ"
+  },
+  {
+   "id": "cm2-12",
+   "g": "ஙௌ",
+   "roman": "ngau",
+   "con": "m2",
+   "vowel": "u12",
+   "conG": "ங்",
+   "vowelG": "ஔ",
+   "note": "ங் + ஔ"
+  },
+  {
+   "id": "cm3-1",
+   "g": "ச",
+   "roman": "cha",
+   "con": "m3",
+   "vowel": "u1",
+   "conG": "ச்",
+   "vowelG": "அ",
+   "note": "ச் + அ"
+  },
+  {
+   "id": "cm3-2",
+   "g": "சா",
+   "roman": "chaa",
+   "con": "m3",
+   "vowel": "u2",
+   "conG": "ச்",
+   "vowelG": "ஆ",
+   "note": "ச் + ஆ"
+  },
+  {
+   "id": "cm3-3",
+   "g": "சி",
+   "roman": "chi",
+   "con": "m3",
+   "vowel": "u3",
+   "conG": "ச்",
+   "vowelG": "இ",
+   "note": "ச் + இ"
+  },
+  {
+   "id": "cm3-4",
+   "g": "சீ",
+   "roman": "chee",
+   "con": "m3",
+   "vowel": "u4",
+   "conG": "ச்",
+   "vowelG": "ஈ",
+   "note": "ச் + ஈ"
+  },
+  {
+   "id": "cm3-5",
+   "g": "சு",
+   "roman": "chu",
+   "con": "m3",
+   "vowel": "u5",
+   "conG": "ச்",
+   "vowelG": "உ",
+   "note": "ச் + உ"
+  },
+  {
+   "id": "cm3-6",
+   "g": "சூ",
+   "roman": "choo",
+   "con": "m3",
+   "vowel": "u6",
+   "conG": "ச்",
+   "vowelG": "ஊ",
+   "note": "ச் + ஊ"
+  },
+  {
+   "id": "cm3-7",
+   "g": "செ",
+   "roman": "che",
+   "con": "m3",
+   "vowel": "u7",
+   "conG": "ச்",
+   "vowelG": "எ",
+   "note": "ச் + எ"
+  },
+  {
+   "id": "cm3-8",
+   "g": "சே",
+   "roman": "chae",
+   "con": "m3",
+   "vowel": "u8",
+   "conG": "ச்",
+   "vowelG": "ஏ",
+   "note": "ச் + ஏ"
+  },
+  {
+   "id": "cm3-9",
+   "g": "சை",
+   "roman": "chai",
+   "con": "m3",
+   "vowel": "u9",
+   "conG": "ச்",
+   "vowelG": "ஐ",
+   "note": "ச் + ஐ"
+  },
+  {
+   "id": "cm3-10",
+   "g": "சொ",
+   "roman": "cho",
+   "con": "m3",
+   "vowel": "u10",
+   "conG": "ச்",
+   "vowelG": "ஒ",
+   "note": "ச் + ஒ"
+  },
+  {
+   "id": "cm3-11",
+   "g": "சோ",
+   "roman": "choa",
+   "con": "m3",
+   "vowel": "u11",
+   "conG": "ச்",
+   "vowelG": "ஓ",
+   "note": "ச் + ஓ"
+  },
+  {
+   "id": "cm3-12",
+   "g": "சௌ",
+   "roman": "chau",
+   "con": "m3",
+   "vowel": "u12",
+   "conG": "ச்",
+   "vowelG": "ஔ",
+   "note": "ச் + ஔ"
+  },
+  {
+   "id": "cm4-1",
+   "g": "ஞ",
+   "roman": "nja",
+   "con": "m4",
+   "vowel": "u1",
+   "conG": "ஞ்",
+   "vowelG": "அ",
+   "note": "ஞ் + அ"
+  },
+  {
+   "id": "cm4-2",
+   "g": "ஞா",
+   "roman": "njaa",
+   "con": "m4",
+   "vowel": "u2",
+   "conG": "ஞ்",
+   "vowelG": "ஆ",
+   "note": "ஞ் + ஆ"
+  },
+  {
+   "id": "cm4-3",
+   "g": "ஞி",
+   "roman": "nji",
+   "con": "m4",
+   "vowel": "u3",
+   "conG": "ஞ்",
+   "vowelG": "இ",
+   "note": "ஞ் + இ"
+  },
+  {
+   "id": "cm4-4",
+   "g": "ஞீ",
+   "roman": "njee",
+   "con": "m4",
+   "vowel": "u4",
+   "conG": "ஞ்",
+   "vowelG": "ஈ",
+   "note": "ஞ் + ஈ"
+  },
+  {
+   "id": "cm4-5",
+   "g": "ஞு",
+   "roman": "nju",
+   "con": "m4",
+   "vowel": "u5",
+   "conG": "ஞ்",
+   "vowelG": "உ",
+   "note": "ஞ் + உ"
+  },
+  {
+   "id": "cm4-6",
+   "g": "ஞூ",
+   "roman": "njoo",
+   "con": "m4",
+   "vowel": "u6",
+   "conG": "ஞ்",
+   "vowelG": "ஊ",
+   "note": "ஞ் + ஊ"
+  },
+  {
+   "id": "cm4-7",
+   "g": "ஞெ",
+   "roman": "nje",
+   "con": "m4",
+   "vowel": "u7",
+   "conG": "ஞ்",
+   "vowelG": "எ",
+   "note": "ஞ் + எ"
+  },
+  {
+   "id": "cm4-8",
+   "g": "ஞே",
+   "roman": "njae",
+   "con": "m4",
+   "vowel": "u8",
+   "conG": "ஞ்",
+   "vowelG": "ஏ",
+   "note": "ஞ் + ஏ"
+  },
+  {
+   "id": "cm4-9",
+   "g": "ஞை",
+   "roman": "njai",
+   "con": "m4",
+   "vowel": "u9",
+   "conG": "ஞ்",
+   "vowelG": "ஐ",
+   "note": "ஞ் + ஐ"
+  },
+  {
+   "id": "cm4-10",
+   "g": "ஞொ",
+   "roman": "njo",
+   "con": "m4",
+   "vowel": "u10",
+   "conG": "ஞ்",
+   "vowelG": "ஒ",
+   "note": "ஞ் + ஒ"
+  },
+  {
+   "id": "cm4-11",
+   "g": "ஞோ",
+   "roman": "njoa",
+   "con": "m4",
+   "vowel": "u11",
+   "conG": "ஞ்",
+   "vowelG": "ஓ",
+   "note": "ஞ் + ஓ"
+  },
+  {
+   "id": "cm4-12",
+   "g": "ஞௌ",
+   "roman": "njau",
+   "con": "m4",
+   "vowel": "u12",
+   "conG": "ஞ்",
+   "vowelG": "ஔ",
+   "note": "ஞ் + ஔ"
+  },
+  {
+   "id": "cm5-1",
+   "g": "ட",
+   "roman": "ta",
+   "con": "m5",
+   "vowel": "u1",
+   "conG": "ட்",
+   "vowelG": "அ",
+   "note": "ட் + அ"
+  },
+  {
+   "id": "cm5-2",
+   "g": "டா",
+   "roman": "taa",
+   "con": "m5",
+   "vowel": "u2",
+   "conG": "ட்",
+   "vowelG": "ஆ",
+   "note": "ட் + ஆ"
+  },
+  {
+   "id": "cm5-3",
+   "g": "டி",
+   "roman": "ti",
+   "con": "m5",
+   "vowel": "u3",
+   "conG": "ட்",
+   "vowelG": "இ",
+   "note": "ட் + இ"
+  },
+  {
+   "id": "cm5-4",
+   "g": "டீ",
+   "roman": "tee",
+   "con": "m5",
+   "vowel": "u4",
+   "conG": "ட்",
+   "vowelG": "ஈ",
+   "note": "ட் + ஈ"
+  },
+  {
+   "id": "cm5-5",
+   "g": "டு",
+   "roman": "tu",
+   "con": "m5",
+   "vowel": "u5",
+   "conG": "ட்",
+   "vowelG": "உ",
+   "note": "ட் + உ"
+  },
+  {
+   "id": "cm5-6",
+   "g": "டூ",
+   "roman": "too",
+   "con": "m5",
+   "vowel": "u6",
+   "conG": "ட்",
+   "vowelG": "ஊ",
+   "note": "ட் + ஊ"
+  },
+  {
+   "id": "cm5-7",
+   "g": "டெ",
+   "roman": "te",
+   "con": "m5",
+   "vowel": "u7",
+   "conG": "ட்",
+   "vowelG": "எ",
+   "note": "ட் + எ"
+  },
+  {
+   "id": "cm5-8",
+   "g": "டே",
+   "roman": "tae",
+   "con": "m5",
+   "vowel": "u8",
+   "conG": "ட்",
+   "vowelG": "ஏ",
+   "note": "ட் + ஏ"
+  },
+  {
+   "id": "cm5-9",
+   "g": "டை",
+   "roman": "tai",
+   "con": "m5",
+   "vowel": "u9",
+   "conG": "ட்",
+   "vowelG": "ஐ",
+   "note": "ட் + ஐ"
+  },
+  {
+   "id": "cm5-10",
+   "g": "டொ",
+   "roman": "to",
+   "con": "m5",
+   "vowel": "u10",
+   "conG": "ட்",
+   "vowelG": "ஒ",
+   "note": "ட் + ஒ"
+  },
+  {
+   "id": "cm5-11",
+   "g": "டோ",
+   "roman": "toa",
+   "con": "m5",
+   "vowel": "u11",
+   "conG": "ட்",
+   "vowelG": "ஓ",
+   "note": "ட் + ஓ"
+  },
+  {
+   "id": "cm5-12",
+   "g": "டௌ",
+   "roman": "tau",
+   "con": "m5",
+   "vowel": "u12",
+   "conG": "ட்",
+   "vowelG": "ஔ",
+   "note": "ட் + ஔ"
+  },
+  {
+   "id": "cm6-1",
+   "g": "ண",
+   "roman": "Na",
+   "con": "m6",
+   "vowel": "u1",
+   "conG": "ண்",
+   "vowelG": "அ",
+   "note": "ண் + அ"
+  },
+  {
+   "id": "cm6-2",
+   "g": "ணா",
+   "roman": "Naa",
+   "con": "m6",
+   "vowel": "u2",
+   "conG": "ண்",
+   "vowelG": "ஆ",
+   "note": "ண் + ஆ"
+  },
+  {
+   "id": "cm6-3",
+   "g": "ணி",
+   "roman": "Ni",
+   "con": "m6",
+   "vowel": "u3",
+   "conG": "ண்",
+   "vowelG": "இ",
+   "note": "ண் + இ"
+  },
+  {
+   "id": "cm6-4",
+   "g": "ணீ",
+   "roman": "Nee",
+   "con": "m6",
+   "vowel": "u4",
+   "conG": "ண்",
+   "vowelG": "ஈ",
+   "note": "ண் + ஈ"
+  },
+  {
+   "id": "cm6-5",
+   "g": "ணு",
+   "roman": "Nu",
+   "con": "m6",
+   "vowel": "u5",
+   "conG": "ண்",
+   "vowelG": "உ",
+   "note": "ண் + உ"
+  },
+  {
+   "id": "cm6-6",
+   "g": "ணூ",
+   "roman": "Noo",
+   "con": "m6",
+   "vowel": "u6",
+   "conG": "ண்",
+   "vowelG": "ஊ",
+   "note": "ண் + ஊ"
+  },
+  {
+   "id": "cm6-7",
+   "g": "ணெ",
+   "roman": "Ne",
+   "con": "m6",
+   "vowel": "u7",
+   "conG": "ண்",
+   "vowelG": "எ",
+   "note": "ண் + எ"
+  },
+  {
+   "id": "cm6-8",
+   "g": "ணே",
+   "roman": "Nae",
+   "con": "m6",
+   "vowel": "u8",
+   "conG": "ண்",
+   "vowelG": "ஏ",
+   "note": "ண் + ஏ"
+  },
+  {
+   "id": "cm6-9",
+   "g": "ணை",
+   "roman": "Nai",
+   "con": "m6",
+   "vowel": "u9",
+   "conG": "ண்",
+   "vowelG": "ஐ",
+   "note": "ண் + ஐ"
+  },
+  {
+   "id": "cm6-10",
+   "g": "ணொ",
+   "roman": "No",
+   "con": "m6",
+   "vowel": "u10",
+   "conG": "ண்",
+   "vowelG": "ஒ",
+   "note": "ண் + ஒ"
+  },
+  {
+   "id": "cm6-11",
+   "g": "ணோ",
+   "roman": "Noa",
+   "con": "m6",
+   "vowel": "u11",
+   "conG": "ண்",
+   "vowelG": "ஓ",
+   "note": "ண் + ஓ"
+  },
+  {
+   "id": "cm6-12",
+   "g": "ணௌ",
+   "roman": "Nau",
+   "con": "m6",
+   "vowel": "u12",
+   "conG": "ண்",
+   "vowelG": "ஔ",
+   "note": "ண் + ஔ"
+  },
+  {
+   "id": "cm7-1",
+   "g": "த",
+   "roman": "tha",
+   "con": "m7",
+   "vowel": "u1",
+   "conG": "த்",
+   "vowelG": "அ",
+   "note": "த் + அ"
+  },
+  {
+   "id": "cm7-2",
+   "g": "தா",
+   "roman": "thaa",
+   "con": "m7",
+   "vowel": "u2",
+   "conG": "த்",
+   "vowelG": "ஆ",
+   "note": "த் + ஆ"
+  },
+  {
+   "id": "cm7-3",
+   "g": "தி",
+   "roman": "thi",
+   "con": "m7",
+   "vowel": "u3",
+   "conG": "த்",
+   "vowelG": "இ",
+   "note": "த் + இ"
+  },
+  {
+   "id": "cm7-4",
+   "g": "தீ",
+   "roman": "thee",
+   "con": "m7",
+   "vowel": "u4",
+   "conG": "த்",
+   "vowelG": "ஈ",
+   "note": "த் + ஈ"
+  },
+  {
+   "id": "cm7-5",
+   "g": "து",
+   "roman": "thu",
+   "con": "m7",
+   "vowel": "u5",
+   "conG": "த்",
+   "vowelG": "உ",
+   "note": "த் + உ"
+  },
+  {
+   "id": "cm7-6",
+   "g": "தூ",
+   "roman": "thoo",
+   "con": "m7",
+   "vowel": "u6",
+   "conG": "த்",
+   "vowelG": "ஊ",
+   "note": "த் + ஊ"
+  },
+  {
+   "id": "cm7-7",
+   "g": "தெ",
+   "roman": "the",
+   "con": "m7",
+   "vowel": "u7",
+   "conG": "த்",
+   "vowelG": "எ",
+   "note": "த் + எ"
+  },
+  {
+   "id": "cm7-8",
+   "g": "தே",
+   "roman": "thae",
+   "con": "m7",
+   "vowel": "u8",
+   "conG": "த்",
+   "vowelG": "ஏ",
+   "note": "த் + ஏ"
+  },
+  {
+   "id": "cm7-9",
+   "g": "தை",
+   "roman": "thai",
+   "con": "m7",
+   "vowel": "u9",
+   "conG": "த்",
+   "vowelG": "ஐ",
+   "note": "த் + ஐ"
+  },
+  {
+   "id": "cm7-10",
+   "g": "தொ",
+   "roman": "tho",
+   "con": "m7",
+   "vowel": "u10",
+   "conG": "த்",
+   "vowelG": "ஒ",
+   "note": "த் + ஒ"
+  },
+  {
+   "id": "cm7-11",
+   "g": "தோ",
+   "roman": "thoa",
+   "con": "m7",
+   "vowel": "u11",
+   "conG": "த்",
+   "vowelG": "ஓ",
+   "note": "த் + ஓ"
+  },
+  {
+   "id": "cm7-12",
+   "g": "தௌ",
+   "roman": "thau",
+   "con": "m7",
+   "vowel": "u12",
+   "conG": "த்",
+   "vowelG": "ஔ",
+   "note": "த் + ஔ"
+  },
+  {
+   "id": "cm8-1",
+   "g": "ந",
+   "roman": "na",
+   "con": "m8",
+   "vowel": "u1",
+   "conG": "ந்",
+   "vowelG": "அ",
+   "note": "ந் + அ"
+  },
+  {
+   "id": "cm8-2",
+   "g": "நா",
+   "roman": "naa",
+   "con": "m8",
+   "vowel": "u2",
+   "conG": "ந்",
+   "vowelG": "ஆ",
+   "note": "ந் + ஆ"
+  },
+  {
+   "id": "cm8-3",
+   "g": "நி",
+   "roman": "ni",
+   "con": "m8",
+   "vowel": "u3",
+   "conG": "ந்",
+   "vowelG": "இ",
+   "note": "ந் + இ"
+  },
+  {
+   "id": "cm8-4",
+   "g": "நீ",
+   "roman": "nee",
+   "con": "m8",
+   "vowel": "u4",
+   "conG": "ந்",
+   "vowelG": "ஈ",
+   "note": "ந் + ஈ"
+  },
+  {
+   "id": "cm8-5",
+   "g": "நு",
+   "roman": "nu",
+   "con": "m8",
+   "vowel": "u5",
+   "conG": "ந்",
+   "vowelG": "உ",
+   "note": "ந் + உ"
+  },
+  {
+   "id": "cm8-6",
+   "g": "நூ",
+   "roman": "noo",
+   "con": "m8",
+   "vowel": "u6",
+   "conG": "ந்",
+   "vowelG": "ஊ",
+   "note": "ந் + ஊ"
+  },
+  {
+   "id": "cm8-7",
+   "g": "நெ",
+   "roman": "ne",
+   "con": "m8",
+   "vowel": "u7",
+   "conG": "ந்",
+   "vowelG": "எ",
+   "note": "ந் + எ"
+  },
+  {
+   "id": "cm8-8",
+   "g": "நே",
+   "roman": "nae",
+   "con": "m8",
+   "vowel": "u8",
+   "conG": "ந்",
+   "vowelG": "ஏ",
+   "note": "ந் + ஏ"
+  },
+  {
+   "id": "cm8-9",
+   "g": "நை",
+   "roman": "nai",
+   "con": "m8",
+   "vowel": "u9",
+   "conG": "ந்",
+   "vowelG": "ஐ",
+   "note": "ந் + ஐ"
+  },
+  {
+   "id": "cm8-10",
+   "g": "நொ",
+   "roman": "no",
+   "con": "m8",
+   "vowel": "u10",
+   "conG": "ந்",
+   "vowelG": "ஒ",
+   "note": "ந் + ஒ"
+  },
+  {
+   "id": "cm8-11",
+   "g": "நோ",
+   "roman": "noa",
+   "con": "m8",
+   "vowel": "u11",
+   "conG": "ந்",
+   "vowelG": "ஓ",
+   "note": "ந் + ஓ"
+  },
+  {
+   "id": "cm8-12",
+   "g": "நௌ",
+   "roman": "nau",
+   "con": "m8",
+   "vowel": "u12",
+   "conG": "ந்",
+   "vowelG": "ஔ",
+   "note": "ந் + ஔ"
+  },
+  {
+   "id": "cm9-1",
+   "g": "ப",
+   "roman": "pa",
+   "con": "m9",
+   "vowel": "u1",
+   "conG": "ப்",
+   "vowelG": "அ",
+   "note": "ப் + அ"
+  },
+  {
+   "id": "cm9-2",
+   "g": "பா",
+   "roman": "paa",
+   "con": "m9",
+   "vowel": "u2",
+   "conG": "ப்",
+   "vowelG": "ஆ",
+   "note": "ப் + ஆ"
+  },
+  {
+   "id": "cm9-3",
+   "g": "பி",
+   "roman": "pi",
+   "con": "m9",
+   "vowel": "u3",
+   "conG": "ப்",
+   "vowelG": "இ",
+   "note": "ப் + இ"
+  },
+  {
+   "id": "cm9-4",
+   "g": "பீ",
+   "roman": "pee",
+   "con": "m9",
+   "vowel": "u4",
+   "conG": "ப்",
+   "vowelG": "ஈ",
+   "note": "ப் + ஈ"
+  },
+  {
+   "id": "cm9-5",
+   "g": "பு",
+   "roman": "pu",
+   "con": "m9",
+   "vowel": "u5",
+   "conG": "ப்",
+   "vowelG": "உ",
+   "note": "ப் + உ"
+  },
+  {
+   "id": "cm9-6",
+   "g": "பூ",
+   "roman": "poo",
+   "con": "m9",
+   "vowel": "u6",
+   "conG": "ப்",
+   "vowelG": "ஊ",
+   "note": "ப் + ஊ"
+  },
+  {
+   "id": "cm9-7",
+   "g": "பெ",
+   "roman": "pe",
+   "con": "m9",
+   "vowel": "u7",
+   "conG": "ப்",
+   "vowelG": "எ",
+   "note": "ப் + எ"
+  },
+  {
+   "id": "cm9-8",
+   "g": "பே",
+   "roman": "pae",
+   "con": "m9",
+   "vowel": "u8",
+   "conG": "ப்",
+   "vowelG": "ஏ",
+   "note": "ப் + ஏ"
+  },
+  {
+   "id": "cm9-9",
+   "g": "பை",
+   "roman": "pai",
+   "con": "m9",
+   "vowel": "u9",
+   "conG": "ப்",
+   "vowelG": "ஐ",
+   "note": "ப் + ஐ"
+  },
+  {
+   "id": "cm9-10",
+   "g": "பொ",
+   "roman": "po",
+   "con": "m9",
+   "vowel": "u10",
+   "conG": "ப்",
+   "vowelG": "ஒ",
+   "note": "ப் + ஒ"
+  },
+  {
+   "id": "cm9-11",
+   "g": "போ",
+   "roman": "poa",
+   "con": "m9",
+   "vowel": "u11",
+   "conG": "ப்",
+   "vowelG": "ஓ",
+   "note": "ப் + ஓ"
+  },
+  {
+   "id": "cm9-12",
+   "g": "பௌ",
+   "roman": "pau",
+   "con": "m9",
+   "vowel": "u12",
+   "conG": "ப்",
+   "vowelG": "ஔ",
+   "note": "ப் + ஔ"
+  },
+  {
+   "id": "cm10-1",
+   "g": "ம",
+   "roman": "ma",
+   "con": "m10",
+   "vowel": "u1",
+   "conG": "ம்",
+   "vowelG": "அ",
+   "note": "ம் + அ"
+  },
+  {
+   "id": "cm10-2",
+   "g": "மா",
+   "roman": "maa",
+   "con": "m10",
+   "vowel": "u2",
+   "conG": "ம்",
+   "vowelG": "ஆ",
+   "note": "ம் + ஆ"
+  },
+  {
+   "id": "cm10-3",
+   "g": "மி",
+   "roman": "mi",
+   "con": "m10",
+   "vowel": "u3",
+   "conG": "ம்",
+   "vowelG": "இ",
+   "note": "ம் + இ"
+  },
+  {
+   "id": "cm10-4",
+   "g": "மீ",
+   "roman": "mee",
+   "con": "m10",
+   "vowel": "u4",
+   "conG": "ம்",
+   "vowelG": "ஈ",
+   "note": "ம் + ஈ"
+  },
+  {
+   "id": "cm10-5",
+   "g": "மு",
+   "roman": "mu",
+   "con": "m10",
+   "vowel": "u5",
+   "conG": "ம்",
+   "vowelG": "உ",
+   "note": "ம் + உ"
+  },
+  {
+   "id": "cm10-6",
+   "g": "மூ",
+   "roman": "moo",
+   "con": "m10",
+   "vowel": "u6",
+   "conG": "ம்",
+   "vowelG": "ஊ",
+   "note": "ம் + ஊ"
+  },
+  {
+   "id": "cm10-7",
+   "g": "மெ",
+   "roman": "me",
+   "con": "m10",
+   "vowel": "u7",
+   "conG": "ம்",
+   "vowelG": "எ",
+   "note": "ம் + எ"
+  },
+  {
+   "id": "cm10-8",
+   "g": "மே",
+   "roman": "mae",
+   "con": "m10",
+   "vowel": "u8",
+   "conG": "ம்",
+   "vowelG": "ஏ",
+   "note": "ம் + ஏ"
+  },
+  {
+   "id": "cm10-9",
+   "g": "மை",
+   "roman": "mai",
+   "con": "m10",
+   "vowel": "u9",
+   "conG": "ம்",
+   "vowelG": "ஐ",
+   "note": "ம் + ஐ"
+  },
+  {
+   "id": "cm10-10",
+   "g": "மொ",
+   "roman": "mo",
+   "con": "m10",
+   "vowel": "u10",
+   "conG": "ம்",
+   "vowelG": "ஒ",
+   "note": "ம் + ஒ"
+  },
+  {
+   "id": "cm10-11",
+   "g": "மோ",
+   "roman": "moa",
+   "con": "m10",
+   "vowel": "u11",
+   "conG": "ம்",
+   "vowelG": "ஓ",
+   "note": "ம் + ஓ"
+  },
+  {
+   "id": "cm10-12",
+   "g": "மௌ",
+   "roman": "mau",
+   "con": "m10",
+   "vowel": "u12",
+   "conG": "ம்",
+   "vowelG": "ஔ",
+   "note": "ம் + ஔ"
+  },
+  {
+   "id": "cm11-1",
+   "g": "ய",
+   "roman": "ya",
+   "con": "m11",
+   "vowel": "u1",
+   "conG": "ய்",
+   "vowelG": "அ",
+   "note": "ய் + அ"
+  },
+  {
+   "id": "cm11-2",
+   "g": "யா",
+   "roman": "yaa",
+   "con": "m11",
+   "vowel": "u2",
+   "conG": "ய்",
+   "vowelG": "ஆ",
+   "note": "ய் + ஆ"
+  },
+  {
+   "id": "cm11-3",
+   "g": "யி",
+   "roman": "yi",
+   "con": "m11",
+   "vowel": "u3",
+   "conG": "ய்",
+   "vowelG": "இ",
+   "note": "ய் + இ"
+  },
+  {
+   "id": "cm11-4",
+   "g": "யீ",
+   "roman": "yee",
+   "con": "m11",
+   "vowel": "u4",
+   "conG": "ய்",
+   "vowelG": "ஈ",
+   "note": "ய் + ஈ"
+  },
+  {
+   "id": "cm11-5",
+   "g": "யு",
+   "roman": "yu",
+   "con": "m11",
+   "vowel": "u5",
+   "conG": "ய்",
+   "vowelG": "உ",
+   "note": "ய் + உ"
+  },
+  {
+   "id": "cm11-6",
+   "g": "யூ",
+   "roman": "yoo",
+   "con": "m11",
+   "vowel": "u6",
+   "conG": "ய்",
+   "vowelG": "ஊ",
+   "note": "ய் + ஊ"
+  },
+  {
+   "id": "cm11-7",
+   "g": "யெ",
+   "roman": "ye",
+   "con": "m11",
+   "vowel": "u7",
+   "conG": "ய்",
+   "vowelG": "எ",
+   "note": "ய் + எ"
+  },
+  {
+   "id": "cm11-8",
+   "g": "யே",
+   "roman": "yae",
+   "con": "m11",
+   "vowel": "u8",
+   "conG": "ய்",
+   "vowelG": "ஏ",
+   "note": "ய் + ஏ"
+  },
+  {
+   "id": "cm11-9",
+   "g": "யை",
+   "roman": "yai",
+   "con": "m11",
+   "vowel": "u9",
+   "conG": "ய்",
+   "vowelG": "ஐ",
+   "note": "ய் + ஐ"
+  },
+  {
+   "id": "cm11-10",
+   "g": "யொ",
+   "roman": "yo",
+   "con": "m11",
+   "vowel": "u10",
+   "conG": "ய்",
+   "vowelG": "ஒ",
+   "note": "ய் + ஒ"
+  },
+  {
+   "id": "cm11-11",
+   "g": "யோ",
+   "roman": "yoa",
+   "con": "m11",
+   "vowel": "u11",
+   "conG": "ய்",
+   "vowelG": "ஓ",
+   "note": "ய் + ஓ"
+  },
+  {
+   "id": "cm11-12",
+   "g": "யௌ",
+   "roman": "yau",
+   "con": "m11",
+   "vowel": "u12",
+   "conG": "ய்",
+   "vowelG": "ஔ",
+   "note": "ய் + ஔ"
+  },
+  {
+   "id": "cm12-1",
+   "g": "ர",
+   "roman": "ra",
+   "con": "m12",
+   "vowel": "u1",
+   "conG": "ர்",
+   "vowelG": "அ",
+   "note": "ர் + அ"
+  },
+  {
+   "id": "cm12-2",
+   "g": "ரா",
+   "roman": "raa",
+   "con": "m12",
+   "vowel": "u2",
+   "conG": "ர்",
+   "vowelG": "ஆ",
+   "note": "ர் + ஆ"
+  },
+  {
+   "id": "cm12-3",
+   "g": "ரி",
+   "roman": "ri",
+   "con": "m12",
+   "vowel": "u3",
+   "conG": "ர்",
+   "vowelG": "இ",
+   "note": "ர் + இ"
+  },
+  {
+   "id": "cm12-4",
+   "g": "ரீ",
+   "roman": "ree",
+   "con": "m12",
+   "vowel": "u4",
+   "conG": "ர்",
+   "vowelG": "ஈ",
+   "note": "ர் + ஈ"
+  },
+  {
+   "id": "cm12-5",
+   "g": "ரு",
+   "roman": "ru",
+   "con": "m12",
+   "vowel": "u5",
+   "conG": "ர்",
+   "vowelG": "உ",
+   "note": "ர் + உ"
+  },
+  {
+   "id": "cm12-6",
+   "g": "ரூ",
+   "roman": "roo",
+   "con": "m12",
+   "vowel": "u6",
+   "conG": "ர்",
+   "vowelG": "ஊ",
+   "note": "ர் + ஊ"
+  },
+  {
+   "id": "cm12-7",
+   "g": "ரெ",
+   "roman": "re",
+   "con": "m12",
+   "vowel": "u7",
+   "conG": "ர்",
+   "vowelG": "எ",
+   "note": "ர் + எ"
+  },
+  {
+   "id": "cm12-8",
+   "g": "ரே",
+   "roman": "rae",
+   "con": "m12",
+   "vowel": "u8",
+   "conG": "ர்",
+   "vowelG": "ஏ",
+   "note": "ர் + ஏ"
+  },
+  {
+   "id": "cm12-9",
+   "g": "ரை",
+   "roman": "rai",
+   "con": "m12",
+   "vowel": "u9",
+   "conG": "ர்",
+   "vowelG": "ஐ",
+   "note": "ர் + ஐ"
+  },
+  {
+   "id": "cm12-10",
+   "g": "ரொ",
+   "roman": "ro",
+   "con": "m12",
+   "vowel": "u10",
+   "conG": "ர்",
+   "vowelG": "ஒ",
+   "note": "ர் + ஒ"
+  },
+  {
+   "id": "cm12-11",
+   "g": "ரோ",
+   "roman": "roa",
+   "con": "m12",
+   "vowel": "u11",
+   "conG": "ர்",
+   "vowelG": "ஓ",
+   "note": "ர் + ஓ"
+  },
+  {
+   "id": "cm12-12",
+   "g": "ரௌ",
+   "roman": "rau",
+   "con": "m12",
+   "vowel": "u12",
+   "conG": "ர்",
+   "vowelG": "ஔ",
+   "note": "ர் + ஔ"
+  },
+  {
+   "id": "cm13-1",
+   "g": "ல",
+   "roman": "la",
+   "con": "m13",
+   "vowel": "u1",
+   "conG": "ல்",
+   "vowelG": "அ",
+   "note": "ல் + அ"
+  },
+  {
+   "id": "cm13-2",
+   "g": "லா",
+   "roman": "laa",
+   "con": "m13",
+   "vowel": "u2",
+   "conG": "ல்",
+   "vowelG": "ஆ",
+   "note": "ல் + ஆ"
+  },
+  {
+   "id": "cm13-3",
+   "g": "லி",
+   "roman": "li",
+   "con": "m13",
+   "vowel": "u3",
+   "conG": "ல்",
+   "vowelG": "இ",
+   "note": "ல் + இ"
+  },
+  {
+   "id": "cm13-4",
+   "g": "லீ",
+   "roman": "lee",
+   "con": "m13",
+   "vowel": "u4",
+   "conG": "ல்",
+   "vowelG": "ஈ",
+   "note": "ல் + ஈ"
+  },
+  {
+   "id": "cm13-5",
+   "g": "லு",
+   "roman": "lu",
+   "con": "m13",
+   "vowel": "u5",
+   "conG": "ல்",
+   "vowelG": "உ",
+   "note": "ல் + உ"
+  },
+  {
+   "id": "cm13-6",
+   "g": "லூ",
+   "roman": "loo",
+   "con": "m13",
+   "vowel": "u6",
+   "conG": "ல்",
+   "vowelG": "ஊ",
+   "note": "ல் + ஊ"
+  },
+  {
+   "id": "cm13-7",
+   "g": "லெ",
+   "roman": "le",
+   "con": "m13",
+   "vowel": "u7",
+   "conG": "ல்",
+   "vowelG": "எ",
+   "note": "ல் + எ"
+  },
+  {
+   "id": "cm13-8",
+   "g": "லே",
+   "roman": "lae",
+   "con": "m13",
+   "vowel": "u8",
+   "conG": "ல்",
+   "vowelG": "ஏ",
+   "note": "ல் + ஏ"
+  },
+  {
+   "id": "cm13-9",
+   "g": "லை",
+   "roman": "lai",
+   "con": "m13",
+   "vowel": "u9",
+   "conG": "ல்",
+   "vowelG": "ஐ",
+   "note": "ல் + ஐ"
+  },
+  {
+   "id": "cm13-10",
+   "g": "லொ",
+   "roman": "lo",
+   "con": "m13",
+   "vowel": "u10",
+   "conG": "ல்",
+   "vowelG": "ஒ",
+   "note": "ல் + ஒ"
+  },
+  {
+   "id": "cm13-11",
+   "g": "லோ",
+   "roman": "loa",
+   "con": "m13",
+   "vowel": "u11",
+   "conG": "ல்",
+   "vowelG": "ஓ",
+   "note": "ல் + ஓ"
+  },
+  {
+   "id": "cm13-12",
+   "g": "லௌ",
+   "roman": "lau",
+   "con": "m13",
+   "vowel": "u12",
+   "conG": "ல்",
+   "vowelG": "ஔ",
+   "note": "ல் + ஔ"
+  },
+  {
+   "id": "cm14-1",
+   "g": "வ",
+   "roman": "va",
+   "con": "m14",
+   "vowel": "u1",
+   "conG": "வ்",
+   "vowelG": "அ",
+   "note": "வ் + அ"
+  },
+  {
+   "id": "cm14-2",
+   "g": "வா",
+   "roman": "vaa",
+   "con": "m14",
+   "vowel": "u2",
+   "conG": "வ்",
+   "vowelG": "ஆ",
+   "note": "வ் + ஆ"
+  },
+  {
+   "id": "cm14-3",
+   "g": "வி",
+   "roman": "vi",
+   "con": "m14",
+   "vowel": "u3",
+   "conG": "வ்",
+   "vowelG": "இ",
+   "note": "வ் + இ"
+  },
+  {
+   "id": "cm14-4",
+   "g": "வீ",
+   "roman": "vee",
+   "con": "m14",
+   "vowel": "u4",
+   "conG": "வ்",
+   "vowelG": "ஈ",
+   "note": "வ் + ஈ"
+  },
+  {
+   "id": "cm14-5",
+   "g": "வு",
+   "roman": "vu",
+   "con": "m14",
+   "vowel": "u5",
+   "conG": "வ்",
+   "vowelG": "உ",
+   "note": "வ் + உ"
+  },
+  {
+   "id": "cm14-6",
+   "g": "வூ",
+   "roman": "voo",
+   "con": "m14",
+   "vowel": "u6",
+   "conG": "வ்",
+   "vowelG": "ஊ",
+   "note": "வ் + ஊ"
+  },
+  {
+   "id": "cm14-7",
+   "g": "வெ",
+   "roman": "ve",
+   "con": "m14",
+   "vowel": "u7",
+   "conG": "வ்",
+   "vowelG": "எ",
+   "note": "வ் + எ"
+  },
+  {
+   "id": "cm14-8",
+   "g": "வே",
+   "roman": "vae",
+   "con": "m14",
+   "vowel": "u8",
+   "conG": "வ்",
+   "vowelG": "ஏ",
+   "note": "வ் + ஏ"
+  },
+  {
+   "id": "cm14-9",
+   "g": "வை",
+   "roman": "vai",
+   "con": "m14",
+   "vowel": "u9",
+   "conG": "வ்",
+   "vowelG": "ஐ",
+   "note": "வ் + ஐ"
+  },
+  {
+   "id": "cm14-10",
+   "g": "வொ",
+   "roman": "vo",
+   "con": "m14",
+   "vowel": "u10",
+   "conG": "வ்",
+   "vowelG": "ஒ",
+   "note": "வ் + ஒ"
+  },
+  {
+   "id": "cm14-11",
+   "g": "வோ",
+   "roman": "voa",
+   "con": "m14",
+   "vowel": "u11",
+   "conG": "வ்",
+   "vowelG": "ஓ",
+   "note": "வ் + ஓ"
+  },
+  {
+   "id": "cm14-12",
+   "g": "வௌ",
+   "roman": "vau",
+   "con": "m14",
+   "vowel": "u12",
+   "conG": "வ்",
+   "vowelG": "ஔ",
+   "note": "வ் + ஔ"
+  },
+  {
+   "id": "cm15-1",
+   "g": "ழ",
+   "roman": "zha",
+   "con": "m15",
+   "vowel": "u1",
+   "conG": "ழ்",
+   "vowelG": "அ",
+   "note": "ழ் + அ"
+  },
+  {
+   "id": "cm15-2",
+   "g": "ழா",
+   "roman": "zhaa",
+   "con": "m15",
+   "vowel": "u2",
+   "conG": "ழ்",
+   "vowelG": "ஆ",
+   "note": "ழ் + ஆ"
+  },
+  {
+   "id": "cm15-3",
+   "g": "ழி",
+   "roman": "zhi",
+   "con": "m15",
+   "vowel": "u3",
+   "conG": "ழ்",
+   "vowelG": "இ",
+   "note": "ழ் + இ"
+  },
+  {
+   "id": "cm15-4",
+   "g": "ழீ",
+   "roman": "zhee",
+   "con": "m15",
+   "vowel": "u4",
+   "conG": "ழ்",
+   "vowelG": "ஈ",
+   "note": "ழ் + ஈ"
+  },
+  {
+   "id": "cm15-5",
+   "g": "ழு",
+   "roman": "zhu",
+   "con": "m15",
+   "vowel": "u5",
+   "conG": "ழ்",
+   "vowelG": "உ",
+   "note": "ழ் + உ"
+  },
+  {
+   "id": "cm15-6",
+   "g": "ழூ",
+   "roman": "zhoo",
+   "con": "m15",
+   "vowel": "u6",
+   "conG": "ழ்",
+   "vowelG": "ஊ",
+   "note": "ழ் + ஊ"
+  },
+  {
+   "id": "cm15-7",
+   "g": "ழெ",
+   "roman": "zhe",
+   "con": "m15",
+   "vowel": "u7",
+   "conG": "ழ்",
+   "vowelG": "எ",
+   "note": "ழ் + எ"
+  },
+  {
+   "id": "cm15-8",
+   "g": "ழே",
+   "roman": "zhae",
+   "con": "m15",
+   "vowel": "u8",
+   "conG": "ழ்",
+   "vowelG": "ஏ",
+   "note": "ழ் + ஏ"
+  },
+  {
+   "id": "cm15-9",
+   "g": "ழை",
+   "roman": "zhai",
+   "con": "m15",
+   "vowel": "u9",
+   "conG": "ழ்",
+   "vowelG": "ஐ",
+   "note": "ழ் + ஐ"
+  },
+  {
+   "id": "cm15-10",
+   "g": "ழொ",
+   "roman": "zho",
+   "con": "m15",
+   "vowel": "u10",
+   "conG": "ழ்",
+   "vowelG": "ஒ",
+   "note": "ழ் + ஒ"
+  },
+  {
+   "id": "cm15-11",
+   "g": "ழோ",
+   "roman": "zhoa",
+   "con": "m15",
+   "vowel": "u11",
+   "conG": "ழ்",
+   "vowelG": "ஓ",
+   "note": "ழ் + ஓ"
+  },
+  {
+   "id": "cm15-12",
+   "g": "ழௌ",
+   "roman": "zhau",
+   "con": "m15",
+   "vowel": "u12",
+   "conG": "ழ்",
+   "vowelG": "ஔ",
+   "note": "ழ் + ஔ"
+  },
+  {
+   "id": "cm16-1",
+   "g": "ள",
+   "roman": "La",
+   "con": "m16",
+   "vowel": "u1",
+   "conG": "ள்",
+   "vowelG": "அ",
+   "note": "ள் + அ"
+  },
+  {
+   "id": "cm16-2",
+   "g": "ளா",
+   "roman": "Laa",
+   "con": "m16",
+   "vowel": "u2",
+   "conG": "ள்",
+   "vowelG": "ஆ",
+   "note": "ள் + ஆ"
+  },
+  {
+   "id": "cm16-3",
+   "g": "ளி",
+   "roman": "Li",
+   "con": "m16",
+   "vowel": "u3",
+   "conG": "ள்",
+   "vowelG": "இ",
+   "note": "ள் + இ"
+  },
+  {
+   "id": "cm16-4",
+   "g": "ளீ",
+   "roman": "Lee",
+   "con": "m16",
+   "vowel": "u4",
+   "conG": "ள்",
+   "vowelG": "ஈ",
+   "note": "ள் + ஈ"
+  },
+  {
+   "id": "cm16-5",
+   "g": "ளு",
+   "roman": "Lu",
+   "con": "m16",
+   "vowel": "u5",
+   "conG": "ள்",
+   "vowelG": "உ",
+   "note": "ள் + உ"
+  },
+  {
+   "id": "cm16-6",
+   "g": "ளூ",
+   "roman": "Loo",
+   "con": "m16",
+   "vowel": "u6",
+   "conG": "ள்",
+   "vowelG": "ஊ",
+   "note": "ள் + ஊ"
+  },
+  {
+   "id": "cm16-7",
+   "g": "ளெ",
+   "roman": "Le",
+   "con": "m16",
+   "vowel": "u7",
+   "conG": "ள்",
+   "vowelG": "எ",
+   "note": "ள் + எ"
+  },
+  {
+   "id": "cm16-8",
+   "g": "ளே",
+   "roman": "Lae",
+   "con": "m16",
+   "vowel": "u8",
+   "conG": "ள்",
+   "vowelG": "ஏ",
+   "note": "ள் + ஏ"
+  },
+  {
+   "id": "cm16-9",
+   "g": "ளை",
+   "roman": "Lai",
+   "con": "m16",
+   "vowel": "u9",
+   "conG": "ள்",
+   "vowelG": "ஐ",
+   "note": "ள் + ஐ"
+  },
+  {
+   "id": "cm16-10",
+   "g": "ளொ",
+   "roman": "Lo",
+   "con": "m16",
+   "vowel": "u10",
+   "conG": "ள்",
+   "vowelG": "ஒ",
+   "note": "ள் + ஒ"
+  },
+  {
+   "id": "cm16-11",
+   "g": "ளோ",
+   "roman": "Loa",
+   "con": "m16",
+   "vowel": "u11",
+   "conG": "ள்",
+   "vowelG": "ஓ",
+   "note": "ள் + ஓ"
+  },
+  {
+   "id": "cm16-12",
+   "g": "ளௌ",
+   "roman": "Lau",
+   "con": "m16",
+   "vowel": "u12",
+   "conG": "ள்",
+   "vowelG": "ஔ",
+   "note": "ள் + ஔ"
+  },
+  {
+   "id": "cm17-1",
+   "g": "ற",
+   "roman": "tra",
+   "con": "m17",
+   "vowel": "u1",
+   "conG": "ற்",
+   "vowelG": "அ",
+   "note": "ற் + அ"
+  },
+  {
+   "id": "cm17-2",
+   "g": "றா",
+   "roman": "traa",
+   "con": "m17",
+   "vowel": "u2",
+   "conG": "ற்",
+   "vowelG": "ஆ",
+   "note": "ற் + ஆ"
+  },
+  {
+   "id": "cm17-3",
+   "g": "றி",
+   "roman": "tri",
+   "con": "m17",
+   "vowel": "u3",
+   "conG": "ற்",
+   "vowelG": "இ",
+   "note": "ற் + இ"
+  },
+  {
+   "id": "cm17-4",
+   "g": "றீ",
+   "roman": "tree",
+   "con": "m17",
+   "vowel": "u4",
+   "conG": "ற்",
+   "vowelG": "ஈ",
+   "note": "ற் + ஈ"
+  },
+  {
+   "id": "cm17-5",
+   "g": "று",
+   "roman": "tru",
+   "con": "m17",
+   "vowel": "u5",
+   "conG": "ற்",
+   "vowelG": "உ",
+   "note": "ற் + உ"
+  },
+  {
+   "id": "cm17-6",
+   "g": "றூ",
+   "roman": "troo",
+   "con": "m17",
+   "vowel": "u6",
+   "conG": "ற்",
+   "vowelG": "ஊ",
+   "note": "ற் + ஊ"
+  },
+  {
+   "id": "cm17-7",
+   "g": "றெ",
+   "roman": "tre",
+   "con": "m17",
+   "vowel": "u7",
+   "conG": "ற்",
+   "vowelG": "எ",
+   "note": "ற் + எ"
+  },
+  {
+   "id": "cm17-8",
+   "g": "றே",
+   "roman": "trae",
+   "con": "m17",
+   "vowel": "u8",
+   "conG": "ற்",
+   "vowelG": "ஏ",
+   "note": "ற் + ஏ"
+  },
+  {
+   "id": "cm17-9",
+   "g": "றை",
+   "roman": "trai",
+   "con": "m17",
+   "vowel": "u9",
+   "conG": "ற்",
+   "vowelG": "ஐ",
+   "note": "ற் + ஐ"
+  },
+  {
+   "id": "cm17-10",
+   "g": "றொ",
+   "roman": "tro",
+   "con": "m17",
+   "vowel": "u10",
+   "conG": "ற்",
+   "vowelG": "ஒ",
+   "note": "ற் + ஒ"
+  },
+  {
+   "id": "cm17-11",
+   "g": "றோ",
+   "roman": "troa",
+   "con": "m17",
+   "vowel": "u11",
+   "conG": "ற்",
+   "vowelG": "ஓ",
+   "note": "ற் + ஓ"
+  },
+  {
+   "id": "cm17-12",
+   "g": "றௌ",
+   "roman": "trau",
+   "con": "m17",
+   "vowel": "u12",
+   "conG": "ற்",
+   "vowelG": "ஔ",
+   "note": "ற் + ஔ"
+  },
+  {
+   "id": "cm18-1",
+   "g": "ன",
+   "roman": "na",
+   "con": "m18",
+   "vowel": "u1",
+   "conG": "ன்",
+   "vowelG": "அ",
+   "note": "ன் + அ"
+  },
+  {
+   "id": "cm18-2",
+   "g": "னா",
+   "roman": "naa",
+   "con": "m18",
+   "vowel": "u2",
+   "conG": "ன்",
+   "vowelG": "ஆ",
+   "note": "ன் + ஆ"
+  },
+  {
+   "id": "cm18-3",
+   "g": "னி",
+   "roman": "ni",
+   "con": "m18",
+   "vowel": "u3",
+   "conG": "ன்",
+   "vowelG": "இ",
+   "note": "ன் + இ"
+  },
+  {
+   "id": "cm18-4",
+   "g": "னீ",
+   "roman": "nee",
+   "con": "m18",
+   "vowel": "u4",
+   "conG": "ன்",
+   "vowelG": "ஈ",
+   "note": "ன் + ஈ"
+  },
+  {
+   "id": "cm18-5",
+   "g": "னு",
+   "roman": "nu",
+   "con": "m18",
+   "vowel": "u5",
+   "conG": "ன்",
+   "vowelG": "உ",
+   "note": "ன் + உ"
+  },
+  {
+   "id": "cm18-6",
+   "g": "னூ",
+   "roman": "noo",
+   "con": "m18",
+   "vowel": "u6",
+   "conG": "ன்",
+   "vowelG": "ஊ",
+   "note": "ன் + ஊ"
+  },
+  {
+   "id": "cm18-7",
+   "g": "னெ",
+   "roman": "ne",
+   "con": "m18",
+   "vowel": "u7",
+   "conG": "ன்",
+   "vowelG": "எ",
+   "note": "ன் + எ"
+  },
+  {
+   "id": "cm18-8",
+   "g": "னே",
+   "roman": "nae",
+   "con": "m18",
+   "vowel": "u8",
+   "conG": "ன்",
+   "vowelG": "ஏ",
+   "note": "ன் + ஏ"
+  },
+  {
+   "id": "cm18-9",
+   "g": "னை",
+   "roman": "nai",
+   "con": "m18",
+   "vowel": "u9",
+   "conG": "ன்",
+   "vowelG": "ஐ",
+   "note": "ன் + ஐ"
+  },
+  {
+   "id": "cm18-10",
+   "g": "னொ",
+   "roman": "no",
+   "con": "m18",
+   "vowel": "u10",
+   "conG": "ன்",
+   "vowelG": "ஒ",
+   "note": "ன் + ஒ"
+  },
+  {
+   "id": "cm18-11",
+   "g": "னோ",
+   "roman": "noa",
+   "con": "m18",
+   "vowel": "u11",
+   "conG": "ன்",
+   "vowelG": "ஓ",
+   "note": "ன் + ஓ"
+  },
+  {
+   "id": "cm18-12",
+   "g": "னௌ",
+   "roman": "nau",
+   "con": "m18",
+   "vowel": "u12",
+   "conG": "ன்",
+   "vowelG": "ஔ",
+   "note": "ன் + ஔ"
+  }
+ ],
+ "aytham": {
+  "id": "ay",
+  "g": "ஃ",
+  "roman": "ah",
+  "sound": "rare aytham",
+  "example": "எஃகு",
+  "exEn": "steel",
+  "note": "A rare letter. You only need to recognise it."
+ }
+}

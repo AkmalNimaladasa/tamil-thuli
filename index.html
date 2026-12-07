@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a1230">
+  <meta name="description" content="Learn Tamil one drop at a time: all 247 letters, everyday words, then sentences. A free, offline-friendly game for Sri Lankan Tamil.">
+  <title>Thuli — Learn Tamil, one drop at a time</title>
+  <link rel="manifest" href="manifest.webmanifest?v=3">
+  <link rel="apple-touch-icon" href="icons/apple-touch.png?v=3">
+  <link rel="icon" href="icons/favicon.svg?v=3" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;700;800&family=Noto+Sans+Tamil:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=3">
+</head>
+<body>
+  <div id="app"><div style="padding:40px;text-align:center">Loading Thuli…</div></div>
+  <div id="toasts" aria-live="polite"></div>
+  <script src="data/alphabet.js?v=3"></script>
+  <script src="data/words.js?v=3"></script>
+  <script src="data/sentences.js?v=3"></script>
+  <script src="data/sources.js?v=3"></script>
+  <script src="js/core.js?v=3"></script>
+  <script src="js/app.js?v=3"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(function () {});
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,789 @@
+{
+ "items": [
+  {
+   "id": "s001",
+   "ta": "நான் இருக்கிறேன்",
+   "en": "I am.",
+   "note": "Add a place word to say where.",
+   "group": "Starting sentences",
+   "tokens": [
+    "நான்",
+    "இருக்கிறேன்"
+   ],
+   "requires": [
+    "w001",
+    "w006"
+   ],
+   "roman": "naan irukkiren"
+  },
+  {
+   "id": "s002",
+   "ta": "நீ இருக்கிறாய்",
+   "en": "You are.",
+   "note": "Familiar, one person.",
+   "group": "Starting sentences",
+   "tokens": [
+    "நீ",
+    "இருக்கிறாய்"
+   ],
+   "requires": [
+    "w002",
+    "w007"
+   ],
+   "roman": "nee irukkiray"
+  },
+  {
+   "id": "s003",
+   "ta": "அது இருக்கிறது",
+   "en": "It is there.",
+   "note": "For a thing or animal.",
+   "group": "Starting sentences",
+   "tokens": [
+    "அது",
+    "இருக்கிறது"
+   ],
+   "requires": [
+    "w005",
+    "w008"
+   ],
+   "roman": "adhu irukkiradhu"
+  },
+  {
+   "id": "s004",
+   "ta": "ஆம் நான் இருக்கிறேன்",
+   "en": "Yes, I am.",
+   "note": "A simple yes answer.",
+   "group": "Starting sentences",
+   "tokens": [
+    "ஆம்",
+    "நான்",
+    "இருக்கிறேன்"
+   ],
+   "requires": [
+    "w011",
+    "w001",
+    "w006"
+   ],
+   "roman": "aam naan irukkiren"
+  },
+  {
+   "id": "s005",
+   "ta": "அம்மா இருக்கிறார்",
+   "en": "Mother is here.",
+   "note": "Polite \"is\" for a person.",
+   "group": "Family",
+   "tokens": [
+    "அம்மா",
+    "இருக்கிறார்"
+   ],
+   "requires": [
+    "w012",
+    "w009"
+   ],
+   "roman": "ammaa irukkiraar"
+  },
+  {
+   "id": "s006",
+   "ta": "அப்பா இருக்கிறார்",
+   "en": "Father is here.",
+   "note": "Polite \"is\" for a person.",
+   "group": "Family",
+   "tokens": [
+    "அப்பா",
+    "இருக்கிறார்"
+   ],
+   "requires": [
+    "w013",
+    "w009"
+   ],
+   "roman": "appaa irukkiraar"
+  },
+  {
+   "id": "s007",
+   "ta": "அவள் மகள்",
+   "en": "She is a daughter.",
+   "note": "Short identifying sentence.",
+   "group": "Family",
+   "tokens": [
+    "அவள்",
+    "மகள்"
+   ],
+   "requires": [
+    "w004",
+    "w014"
+   ],
+   "roman": "aval magal"
+  },
+  {
+   "id": "s008",
+   "ta": "அவன் மகன்",
+   "en": "He is a son.",
+   "note": "Short identifying sentence.",
+   "group": "Family",
+   "tokens": [
+    "அவன்",
+    "மகன்"
+   ],
+   "requires": [
+    "w003",
+    "w015"
+   ],
+   "roman": "avan magan"
+  },
+  {
+   "id": "s009",
+   "ta": "வணக்கம்",
+   "en": "Hello / greetings.",
+   "note": "A complete greeting by itself.",
+   "group": "Polite words",
+   "tokens": [
+    "வணக்கம்"
+   ],
+   "requires": [
+    "w017"
+   ],
+   "roman": "vanakkam"
+  },
+  {
+   "id": "s010",
+   "ta": "நன்றி",
+   "en": "Thank you.",
+   "note": "A complete polite phrase.",
+   "group": "Polite words",
+   "tokens": [
+    "நன்றி"
+   ],
+   "requires": [
+    "w018"
+   ],
+   "roman": "nandri"
+  },
+  {
+   "id": "s011",
+   "ta": "தயவுசெய்து",
+   "en": "Please.",
+   "note": "Add it to a request.",
+   "group": "Polite words",
+   "tokens": [
+    "தயவுசெய்து"
+   ],
+   "requires": [
+    "w019"
+   ],
+   "roman": "thayavuseythu"
+  },
+  {
+   "id": "s012",
+   "ta": "மன்னிக்கவும்",
+   "en": "Excuse me / sorry.",
+   "note": "Polite and formal.",
+   "group": "Polite words",
+   "tokens": [
+    "மன்னிக்கவும்"
+   ],
+   "requires": [
+    "w020"
+   ],
+   "roman": "mannikkavum"
+  },
+  {
+   "id": "s013",
+   "ta": "யார்",
+   "en": "Who?",
+   "note": "One-word question.",
+   "group": "Questions",
+   "tokens": [
+    "யார்"
+   ],
+   "requires": [
+    "w022"
+   ],
+   "roman": "yaar"
+  },
+  {
+   "id": "s014",
+   "ta": "என்ன",
+   "en": "What?",
+   "note": "One-word question.",
+   "group": "Questions",
+   "tokens": [
+    "என்ன"
+   ],
+   "requires": [
+    "w023"
+   ],
+   "roman": "enna"
+  },
+  {
+   "id": "s015",
+   "ta": "எங்கே",
+   "en": "Where?",
+   "note": "One-word question.",
+   "group": "Questions",
+   "tokens": [
+    "எங்கே"
+   ],
+   "requires": [
+    "w024"
+   ],
+   "roman": "enge"
+  },
+  {
+   "id": "s016",
+   "ta": "ஏன்",
+   "en": "Why?",
+   "note": "One-word question.",
+   "group": "Questions",
+   "tokens": [
+    "ஏன்"
+   ],
+   "requires": [
+    "w026"
+   ],
+   "roman": "en"
+  },
+  {
+   "id": "s017",
+   "ta": "தண்ணீர் இருக்கிறது",
+   "en": "There is water.",
+   "note": "Thing + \"there is\".",
+   "group": "Food & drink",
+   "tokens": [
+    "தண்ணீர்",
+    "இருக்கிறது"
+   ],
+   "requires": [
+    "w027",
+    "w008"
+   ],
+   "roman": "thanneer irukkiradhu"
+  },
+  {
+   "id": "s018",
+   "ta": "தேநீர் இருக்கிறது",
+   "en": "There is tea.",
+   "note": "Thing + \"there is\".",
+   "group": "Food & drink",
+   "tokens": [
+    "தேநீர்",
+    "இருக்கிறது"
+   ],
+   "requires": [
+    "w028",
+    "w008"
+   ],
+   "roman": "theneer irukkiradhu"
+  },
+  {
+   "id": "s019",
+   "ta": "நான் சோறு விரும்புகிறேன்",
+   "en": "I want a rice meal.",
+   "note": "Thing before \"I want\".",
+   "group": "Food & drink",
+   "tokens": [
+    "நான்",
+    "சோறு",
+    "விரும்புகிறேன்"
+   ],
+   "requires": [
+    "w001",
+    "w029",
+    "w060"
+   ],
+   "roman": "naan soru virumbugiren"
+  },
+  {
+   "id": "s020",
+   "ta": "பால் குடி",
+   "en": "Drink milk.",
+   "note": "A short command.",
+   "group": "Food & drink",
+   "tokens": [
+    "பால்",
+    "குடி"
+   ],
+   "requires": [
+    "w031",
+    "w058"
+   ],
+   "roman": "paal kudi"
+  },
+  {
+   "id": "s021",
+   "ta": "நான் மாம்பழம் விரும்புகிறேன்",
+   "en": "I want a mango.",
+   "note": "Thing before \"I want\".",
+   "group": "More food",
+   "tokens": [
+    "நான்",
+    "மாம்பழம்",
+    "விரும்புகிறேன்"
+   ],
+   "requires": [
+    "w001",
+    "w033",
+    "w060"
+   ],
+   "roman": "naan maampazham virumbugiren"
+  },
+  {
+   "id": "s022",
+   "ta": "வாழைப்பழம் இருக்கிறது",
+   "en": "There is a banana.",
+   "note": "Thing + \"there is\".",
+   "group": "More food",
+   "tokens": [
+    "வாழைப்பழம்",
+    "இருக்கிறது"
+   ],
+   "requires": [
+    "w034",
+    "w008"
+   ],
+   "roman": "vaazhaippazham irukkiradhu"
+  },
+  {
+   "id": "s023",
+   "ta": "முட்டை இருக்கிறது",
+   "en": "There is an egg.",
+   "note": "Thing + \"there is\".",
+   "group": "More food",
+   "tokens": [
+    "முட்டை",
+    "இருக்கிறது"
+   ],
+   "requires": [
+    "w035",
+    "w008"
+   ],
+   "roman": "muttai irukkiradhu"
+  },
+  {
+   "id": "s024",
+   "ta": "நல்ல பழம்",
+   "en": "Good fruit.",
+   "note": "Describing word comes first.",
+   "group": "More food",
+   "tokens": [
+    "நல்ல",
+    "பழம்"
+   ],
+   "requires": [
+    "w074",
+    "w032"
+   ],
+   "roman": "nalla pazham"
+  },
+  {
+   "id": "s025",
+   "ta": "வீடு இங்கே இருக்கிறது",
+   "en": "The house is here.",
+   "note": "Place word before \"is\".",
+   "group": "Places",
+   "tokens": [
+    "வீடு",
+    "இங்கே",
+    "இருக்கிறது"
+   ],
+   "requires": [
+    "w037",
+    "w117",
+    "w008"
+   ],
+   "roman": "veedu inge irukkiradhu"
+  },
+  {
+   "id": "s026",
+   "ta": "கடை அங்கே இருக்கிறது",
+   "en": "The shop is there.",
+   "note": "Place word before \"is\".",
+   "group": "Places",
+   "tokens": [
+    "கடை",
+    "அங்கே",
+    "இருக்கிறது"
+   ],
+   "requires": [
+    "w039",
+    "w118",
+    "w008"
+   ],
+   "roman": "kadai ange irukkiradhu"
+  },
+  {
+   "id": "s027",
+   "ta": "பள்ளி போ",
+   "en": "Go to school.",
+   "note": "A short command.",
+   "group": "Places",
+   "tokens": [
+    "பள்ளி",
+    "போ"
+   ],
+   "requires": [
+    "w038",
+    "w055"
+   ],
+   "roman": "palli po"
+  },
+  {
+   "id": "s028",
+   "ta": "பள்ளிவாசல் எங்கே",
+   "en": "Where is the mosque?",
+   "note": "Question word at the end.",
+   "group": "Places",
+   "tokens": [
+    "பள்ளிவாசல்",
+    "எங்கே"
+   ],
+   "requires": [
+    "w041",
+    "w024"
+   ],
+   "roman": "pallivaasal enge"
+  },
+  {
+   "id": "s029",
+   "ta": "ஒன்று இரண்டு மூன்று",
+   "en": "One, two, three.",
+   "note": "Count slowly.",
+   "group": "Numbers",
+   "tokens": [
+    "ஒன்று",
+    "இரண்டு",
+    "மூன்று"
+   ],
+   "requires": [
+    "w042",
+    "w043",
+    "w044"
+   ],
+   "roman": "ondru irandu moonru"
+  },
+  {
+   "id": "s030",
+   "ta": "நான்கு ஐந்து ஆறு",
+   "en": "Four, five, six.",
+   "note": "Count slowly.",
+   "group": "Numbers",
+   "tokens": [
+    "நான்கு",
+    "ஐந்து",
+    "ஆறு"
+   ],
+   "requires": [
+    "w045",
+    "w046",
+    "w047"
+   ],
+   "roman": "naanku ainthu aaru"
+  },
+  {
+   "id": "s031",
+   "ta": "ஏழு எட்டு ஒன்பது",
+   "en": "Seven, eight, nine.",
+   "note": "Count slowly.",
+   "group": "Numbers",
+   "tokens": [
+    "ஏழு",
+    "எட்டு",
+    "ஒன்பது"
+   ],
+   "requires": [
+    "w048",
+    "w049",
+    "w050"
+   ],
+   "roman": "ezhu ettu onbadhu"
+  },
+  {
+   "id": "s032",
+   "ta": "நான் பத்து விரும்புகிறேன்",
+   "en": "I want ten.",
+   "note": "Number before \"I want\".",
+   "group": "Numbers",
+   "tokens": [
+    "நான்",
+    "பத்து",
+    "விரும்புகிறேன்"
+   ],
+   "requires": [
+    "w001",
+    "w051",
+    "w060"
+   ],
+   "roman": "naan paththu virumbugiren"
+  },
+  {
+   "id": "s033",
+   "ta": "நான் தமிழ் பேசுகிறேன்",
+   "en": "I speak Tamil.",
+   "note": "Language + \"I speak\".",
+   "group": "I do",
+   "tokens": [
+    "நான்",
+    "தமிழ்",
+    "பேசுகிறேன்"
+   ],
+   "requires": [
+    "w001",
+    "w107",
+    "w122"
+   ],
+   "roman": "naan thamizh pesugiren"
+  },
+  {
+   "id": "s034",
+   "ta": "நான் தமிழ் படிக்கிறேன்",
+   "en": "I read / study Tamil.",
+   "note": "Language + \"I read\".",
+   "group": "I do",
+   "tokens": [
+    "நான்",
+    "தமிழ்",
+    "படிக்கிறேன்"
+   ],
+   "requires": [
+    "w001",
+    "w107",
+    "w123"
+   ],
+   "roman": "naan thamizh padikkiren"
+  },
+  {
+   "id": "s035",
+   "ta": "நான் தமிழ் எழுதுகிறேன்",
+   "en": "I write Tamil.",
+   "note": "Language + \"I write\".",
+   "group": "I do",
+   "tokens": [
+    "நான்",
+    "தமிழ்",
+    "எழுதுகிறேன்"
+   ],
+   "requires": [
+    "w001",
+    "w107",
+    "w124"
+   ],
+   "roman": "naan thamizh ezhuthugiren"
+  },
+  {
+   "id": "s036",
+   "ta": "நீ தமிழ் பேசு",
+   "en": "You speak Tamil.",
+   "note": "A short command.",
+   "group": "I do",
+   "tokens": [
+    "நீ",
+    "தமிழ்",
+    "பேசு"
+   ],
+   "requires": [
+    "w002",
+    "w107",
+    "w052"
+   ],
+   "roman": "nee thamizh pesu"
+  },
+  {
+   "id": "s037",
+   "ta": "நான் சோறு சாப்பிடுகிறேன்",
+   "en": "I eat a rice meal.",
+   "note": "Thing before \"I eat\".",
+   "group": "Eating & drinking",
+   "tokens": [
+    "நான்",
+    "சோறு",
+    "சாப்பிடுகிறேன்"
+   ],
+   "requires": [
+    "w001",
+    "w029",
+    "w125"
+   ],
+   "roman": "naan soru saappidugiren"
+  },
+  {
+   "id": "s038",
+   "ta": "நான் தண்ணீர் குடிக்கிறேன்",
+   "en": "I drink water.",
+   "note": "Thing before \"I drink\".",
+   "group": "Eating & drinking",
+   "tokens": [
+    "நான்",
+    "தண்ணீர்",
+    "குடிக்கிறேன்"
+   ],
+   "requires": [
+    "w001",
+    "w027",
+    "w126"
+   ],
+   "roman": "naan thanneer kudikkiren"
+  },
+  {
+   "id": "s039",
+   "ta": "சோறு சாப்பிடு",
+   "en": "Eat the meal.",
+   "note": "A short command.",
+   "group": "Eating & drinking",
+   "tokens": [
+    "சோறு",
+    "சாப்பிடு"
+   ],
+   "requires": [
+    "w029",
+    "w057"
+   ],
+   "roman": "soru saappidu"
+  },
+  {
+   "id": "s040",
+   "ta": "தண்ணீர் குடி",
+   "en": "Drink water.",
+   "note": "A short command.",
+   "group": "Eating & drinking",
+   "tokens": [
+    "தண்ணீர்",
+    "குடி"
+   ],
+   "requires": [
+    "w027",
+    "w058"
+   ],
+   "roman": "thanneer kudi"
+  },
+  {
+   "id": "s041",
+   "ta": "நல்ல பழம்",
+   "en": "Good fruit.",
+   "note": "Describing word comes first.",
+   "group": "Describing",
+   "tokens": [
+    "நல்ல",
+    "பழம்"
+   ],
+   "requires": [
+    "w074",
+    "w032"
+   ],
+   "roman": "nalla pazham"
+  },
+  {
+   "id": "s042",
+   "ta": "பெரிய வீடு",
+   "en": "Big house.",
+   "note": "Describing word comes first.",
+   "group": "Describing",
+   "tokens": [
+    "பெரிய",
+    "வீடு"
+   ],
+   "requires": [
+    "w072",
+    "w037"
+   ],
+   "roman": "periya veedu"
+  },
+  {
+   "id": "s043",
+   "ta": "சிவப்பு கார்",
+   "en": "Red car.",
+   "note": "Colour + noun.",
+   "group": "Describing",
+   "tokens": [
+    "சிவப்பு",
+    "கார்"
+   ],
+   "requires": [
+    "w077",
+    "w113"
+   ],
+   "roman": "sivappu kaar"
+  },
+  {
+   "id": "s044",
+   "ta": "வெள்ளை கார்",
+   "en": "White car.",
+   "note": "Colour + noun.",
+   "group": "Describing",
+   "tokens": [
+    "வெள்ளை",
+    "கார்"
+   ],
+   "requires": [
+    "w080",
+    "w113"
+   ],
+   "roman": "vellai kaar"
+  },
+  {
+   "id": "s045",
+   "ta": "இங்கே வா",
+   "en": "Come here.",
+   "note": "Place + command.",
+   "group": "Everyday talk",
+   "tokens": [
+    "இங்கே",
+    "வா"
+   ],
+   "requires": [
+    "w117",
+    "w056"
+   ],
+   "roman": "inge vaa"
+  },
+  {
+   "id": "s046",
+   "ta": "அங்கே போ",
+   "en": "Go there.",
+   "note": "Place + command.",
+   "group": "Everyday talk",
+   "tokens": [
+    "அங்கே",
+    "போ"
+   ],
+   "requires": [
+    "w118",
+    "w055"
+   ],
+   "roman": "ange po"
+  },
+  {
+   "id": "s047",
+   "ta": "நான் புரிகிறது",
+   "en": "I understand.",
+   "note": "Use when something is clear.",
+   "group": "Everyday talk",
+   "tokens": [
+    "நான்",
+    "புரிகிறது"
+   ],
+   "requires": [
+    "w001",
+    "w061"
+   ],
+   "roman": "naan purigadhu"
+  },
+  {
+   "id": "s048",
+   "ta": "நான் உங்கள் நண்பன்",
+   "en": "I am your friend.",
+   "note": "Polite \"your\".",
+   "group": "Everyday talk",
+   "tokens": [
+    "நான்",
+    "உங்கள்",
+    "நண்பன்"
+   ],
+   "requires": [
+    "w001",
+    "w120",
+    "w067"
+   ],
+   "roman": "naan ungal nanban"
+  }
+ ],
+ "coreTarget": 49
+}
