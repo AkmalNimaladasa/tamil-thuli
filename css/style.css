@@ -63,6 +63,9 @@ svg { width: 20px; height: 20px; fill: currentColor; }
 .big-cta.in-card { margin: 16px 0 0; }
 .soft-note, .fine { color: var(--muted); font-size: 12px; line-height: 1.5; margin: 8px 2px 0; }
 .link { color: var(--teal); font-weight: 900; text-decoration: underline; padding: 0; }
+.echo-strip { display: flex; align-items: center; gap: 6px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 7px 9px; margin: -4px 0 12px; box-shadow: 0 4px 0 var(--shadow); }
+.echo-strip span { flex: 1; font-size: 12px; font-weight: 900; color: var(--muted); }
+.echo-strip button { background: var(--surface2); border: 1px solid var(--line); border-radius: 10px; padding: 7px 9px; font-size: 11px; font-weight: 900; color: var(--teal); }
 
 .quest { display: grid; grid-template-columns: 1fr auto auto; gap: 10px; align-items: center; padding: 8px 0; border-bottom: 1px dashed var(--line); }
 .quest:last-of-type { border-bottom: 0; }
@@ -74,6 +77,8 @@ svg { width: 20px; height: 20px; fill: currentColor; }
 .mini-btn { background: var(--surface2); border: 1px solid var(--line); border-radius: 12px; padding: 7px 10px; font-weight: 900; font-size: 12px; box-shadow: 0 3px 0 var(--shadow); white-space: nowrap; }
 .mini-btn:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--shadow); }
 .mini-btn svg { width: 14px; height: 14px; color: var(--gold); vertical-align: -2px; }
+.mini-btn.wide { display: block; width: 100%; margin-top: 10px; text-align: center; }
+.mini-btn.good { background: var(--ok); color: #05291a; border-color: var(--ok); }
 .chest, .chest-hint { width: 100%; margin-top: 10px; padding: 10px; border-radius: 14px; text-align: center; font-weight: 900; font-size: 13px; }
 .chest { background: var(--gold); color: #241600; box-shadow: 0 4px 0 var(--gold-d); }
 .chest svg { width: 18px; height: 18px; vertical-align: -3px; }
@@ -139,6 +144,14 @@ textarea { width: 100%; background: var(--surface2); border: 1px solid var(--lin
 .speak { margin-top: 10px; padding: 9px 14px; border-radius: 999px; background: var(--surface2); border: 1px solid var(--line); font-weight: 900; font-size: 12px; }
 .speak svg { width: 15px; height: 15px; vertical-align: -3px; color: var(--teal); }
 .speak small { color: var(--muted); font-weight: 700; }
+.audio-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: center; margin-top: 10px; }
+.audio-row .speak { margin-top: 0; }
+.audio-row .link { font-size: 12px; }
+.echo-card { text-align: center; min-height: 280px; }
+.echo-main { font-family: 'Noto Sans Tamil', 'Tamil Sangam MN', var(--display); font-size: clamp(40px, 11vw, 60px); font-weight: 700; color: var(--gold); line-height: 1.25; margin: 14px 0 4px; }
+.echo-hidden { font-size: 54px; letter-spacing: .12em; color: var(--muted); margin: 26px 0 10px; }
+.echo-clue { display: inline-block; color: var(--ink) !important; font-weight: 800; font-size: 14px !important; background: var(--surface2); border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; margin: 8px 0 0; }
+.echo-big { display: block; font-family: var(--display); font-size: 30px; color: var(--gold); margin-top: 14px; }
 .qbody h2 { font-family: var(--display); font-size: 19px; line-height: 1.25; margin: 10px 0 14px; }
 .quiz-glyph { font-family: 'Noto Sans Tamil', var(--display); font-size: 72px; color: var(--gold); font-weight: 700; }
 .opts { display: grid; gap: 9px; }

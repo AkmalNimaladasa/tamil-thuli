@@ -328,6 +328,9 @@ SOURCES = [
     dict(title='Arwi — Arabic-script Tamil',
          url='https://en.wikipedia.org/wiki/Arwi',
          note='Arwi is a separate Arabic-script register, not the Tamil script taught here.'),
+    dict(title='Piper Tamil Rasa Female voice',
+         url='https://huggingface.co/tinisoft/piper-ta_IN-rasa_female-medium',
+         note='CC BY 4.0 synthetic voice used for all bundled recordings; Indian Tamil accent.'),
 ]
 
 def dump(name, obj):

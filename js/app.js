@@ -6,7 +6,8 @@
   const WD = window.THULI_WORDS;
   const SD = window.THULI_SENTENCES;
   const SRC = window.THULI_SOURCES || [];
-  const VERSION = '1';
+  const AUD = window.THULI_AUDIO || { files: {} };
+  const VERSION = '5';
   const KEY = 'thuli.v1';
 
   const LETTER_LEVELS = C.buildLevels(A);
@@ -16,6 +17,10 @@
   const SENT_LEVELS = chunk(SENTS, 4).map((items, i) => ({ id: 'sg' + (i + 1), items, stage: 'sentences' }));
   const ALL_LEVELS = LETTER_LEVELS.concat(WORD_LEVELS, SENT_LEVELS);
   const CORE_TARGET = SD.coreTarget || 49;
+  const TEXT_BY_ID = {};
+  LETTER_LEVELS.forEach(l => l.items.forEach(it => { TEXT_BY_ID[it.id] = it.g; }));
+  WORDS.forEach(w => { TEXT_BY_ID[w.id] = w.ta; });
+  SENTS.forEach(s => { TEXT_BY_ID[s.id] = s.ta; });
 
   function defaults() {
     return {
@@ -24,14 +29,15 @@
       daily: { day: null, m: { lessons: 0, xp: 0, review: 0 }, claims: [], chest: false },
       stats: { lessons: 0, correct: 0, wrong: 0 },
       theme: 'auto', sound: true, speech: true,
-      accessory: 'none', owned: ['none'], seenIntro: false
+      accessory: 'none', owned: ['none'], seenIntro: false,
+      echo: { letters: 0, words: 0, sentences: 0, good: 0, again: 0 }
     };
   }
 
   let ST;
   try { ST = C.mergeState(JSON.parse(localStorage.getItem(KEY) || 'null'), defaults()); }
   catch (_) { ST = defaults(); }
-  let lesson = null, letterStage = 'vowels', toastTimer = 0, audioCtx = null;
+  let lesson = null, letterStage = 'vowels', audioCtx = null, audioEl = null, echo = null;
 
   const $ = (s, r) => (r || document).querySelector(s);
   const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
@@ -171,6 +177,29 @@
       speechSynthesis.speak(u);
     } catch (_) {}
   }
+  function stopAudio() { try { if (audioEl) { audioEl.pause(); audioEl.currentTime = 0; } } catch (_) {} }
+  function playAudio(id, rate) {
+    stopAudio();
+    const url = AUD.files && AUD.files[id];
+    if (!url) { speak(TEXT_BY_ID[id] || id); return; }
+    try {
+      audioEl = new Audio(url); audioEl.playbackRate = rate || 1;
+      audioEl.play().catch(() => speak(TEXT_BY_ID[id] || id));
+    } catch (_) { speak(TEXT_BY_ID[id] || id); }
+  }
+  async function cacheAudio() {
+    const files = Object.values(AUD.files || {});
+    if (!files.length) { toast('Audio files are still being built.'); return; }
+    if (!('caches' in window)) { toast('Offline caching is not supported here.'); return; }
+    const cache = await caches.open('thuli-v' + VERSION + '-audio');
+    const btn = $('[data-act="cache-audio"]');
+    for (let i = 0; i < files.length; i++) {
+      try { await cache.add(files[i]); } catch (_) {}
+      if (btn && i % 50 === 0) btn.textContent = 'Caching ' + i + '/' + files.length;
+    }
+    if (btn) btn.textContent = 'All ' + files.length + ' clips cached offline';
+    toast('All audio works offline now.');
+  }
 
   // ---------- screens ----------
   function homeHTML() {
@@ -192,8 +221,9 @@
         stages.map(s => '<button class="stage-row" data-go="' + s[3] + '"><span>' + s[0] + '</span><i class="bar"><i style="width:' + Math.round(s[1] / s[2] * 100) + '%"></i></i><b>' + s[1] + '/' + s[2] + '</b></button>').join('') +
       '</div>' +
       '<button class="big-cta" data-go="#/lesson/' + nx.id + '">' + I.play + '<span>Continue: ' + esc(levelTitle(nx)) + '</span><em>+ XP</em></button>' +
+      '<div class="echo-strip"><span>Listen & repeat</span><button data-act="echo-open" data-v="letters">Letters</button><button data-act="echo-open" data-v="words">Words</button><button data-act="echo-open" data-v="sentences">Talk</button></div>' +
       '<div class="card quest-card"><div class="card-top"><b>Today’s quests</b><small>' + day() + '</small></div>' + quests + '</div>' +
-      '<div class="soft-note">Progress stays on this device. Backup code is in <button class="link" data-go="#/me">Me</button>.</div>'
+      '<div class="soft-note">Progress stays on this device. Recordings cache after first play. <button class="link" data-go="#/me">Me</button>.</div>'
     );
   }
   function levelTitle(lv) {
@@ -279,6 +309,7 @@
       '<div class="card"><div class="card-top"><b>Sound & voice</b><small>Device voice may not sound Sri Lankan</small></div>' +
         '<div class="row"><span>Button sounds</span><button class="toggle ' + (ST.sound ? 'on' : '') + '" data-act="sound">' + (ST.sound ? 'On' : 'Off') + '</button></div>' +
         '<div class="row"><span>Tamil speak button</span><button class="toggle ' + (ST.speech ? 'on' : '') + '" data-act="speech">' + (ST.speech ? 'On' : 'Off') + '</button></div>' +
+        '<button class="mini-btn wide" data-act="cache-audio">Cache all ' + AUD.count + ' recordings offline</button>' +
       '</div>' +
       '<div class="card"><div class="card-top"><b>Look</b><small>Follows your phone by default</small></div><div class="seg">' +
         ['auto', 'light', 'dark'].map(t => '<button class="' + (ST.theme === t ? 'on' : '') + '" data-act="theme" data-v="' + t + '">' + t + '</button>').join('') + '</div>' +
@@ -298,7 +329,63 @@
   function creditsHTML() {
     return shell('me', '<div class="page-head"><div><small>References</small><h1>Sources</h1></div><button class="icon-btn" data-go="#/me" aria-label="Back">' + I.back + '</button></div>' +
       '<div class="card">' + SRC.map(s => '<div class="src"><b>' + esc(s.title) + '</b><p>' + esc(s.note) + '</p><a href="' + esc(s.url) + '" target="_blank" rel="noopener">Open source ↗</a></div>').join('') +
-      '<p class="fine">All game art, code and exercises are original. No paid API or audio licence is used. Tamil words are everyday vocabulary; pronunciations and spellings follow widely shared written Tamil.</p></div>');
+      '<p class="fine">All game art, code and exercises are original. The bundled voice is synthetic: Piper Tamil Rasa Female by tinisoft, CC BY 4.0, from AI4Bharat Rasa. It is an Indian Tamil voice, not a native Sri Lankan recording. Tamil words are everyday vocabulary; pronunciations and spellings follow widely shared written Tamil.</p></div>');
+  }
+
+  // ---------- listen / repeat / self-check (no microphone) ----------
+  const ECHO_STAGES = [['letters', 'Letters'], ['words', 'Words'], ['sentences', 'Talk']];
+  function echoList(stage) {
+    if (stage === 'words') return WORDS;
+    if (stage === 'sentences') return SENTS;
+    return LETTER_LEVELS.reduce((out, lv) => out.concat(lv.items), []);
+  }
+  function makeEcho(stage) {
+    const list = echoList(stage), start = (ST.echo[stage] || 0) % list.length, items = [];
+    for (let i = 0; i < Math.min(10, list.length); i++) items.push(list[(start + i) % list.length]);
+    return { stage: stage, items: items, idx: 0, phase: 'show', good: 0, again: 0 };
+  }
+  function echoMeta(it, stage) {
+    if (stage === 'letters') return {
+      main: it.g, clue: it.con ? 'Build: ' + it.conG + ' + ' + it.vowelG + ' · ' + it.roman : 'Sound: ' + (it.sound || it.roman),
+      sub: it.roman, example: it.example ? it.example + ' · ' + it.exEn : ''
+    };
+    return { main: it.ta, clue: 'Means: ' + it.en, sub: it.roman, example: it.note || '' };
+  }
+  function echoHTML(stage) {
+    if (!ECHO_STAGES.some(s => s[0] === stage)) stage = 'letters';
+    if (!echo || echo.stage !== stage) echo = makeEcho(stage);
+    const tabs = '<div class="seg">' + ECHO_STAGES.map(s =>
+      '<button class="' + (s[0] === stage ? 'on' : '') + '" data-act="echo-open" data-v="' + s[0] + '">' + s[1] + '</button>').join('') + '</div>';
+    if (echo.phase === 'done') {
+      return shell('home',
+        '<div class="page-head"><div><small>Listen & repeat</small><h1>Round done</h1><p>No mic — you checked yourself.</p></div>' + mascot('party', 70, ST.accessory) + '</div>' + tabs +
+        '<div class="card finish"><b class="echo-big">' + echo.good + ' said well</b><p>' + echo.again + ' to hear again</p>' +
+          '<div class="btn-row"><button class="mini-btn" data-act="echo-more">Another 10</button><button class="mini-btn" data-go="#/home">Home</button></div></div>');
+    }
+    const it = echo.items[echo.idx], m = echoMeta(it, stage), hidden = echo.phase === 'hide';
+    const main = hidden ? '<div class="echo-hidden">••••</div>' : '<div class="echo-main">' + esc(m.main) + '</div>';
+    const clue = echo.phase === 'check' ? '<p class="ex">' + esc(m.example) + '</p>' : '<p class="echo-clue">' + esc(m.clue) + '</p>';
+    let buttons = '';
+    if (echo.phase === 'show') buttons = '<div class="btn-row"><button class="mini-btn" data-act="echo-play" data-id="' + it.id + '">Play</button><button class="mini-btn" data-act="echo-play" data-id="' + it.id + '" data-rate="0.72">Slow</button></div><button class="big-cta in-card" data-act="echo-hide">' + I.play + '<span>Hide text & repeat</span></button>';
+    else if (hidden) buttons = '<div class="btn-row"><button class="mini-btn" data-act="echo-play" data-id="' + it.id + '">Play again</button><button class="mini-btn" data-act="echo-play" data-id="' + it.id + '" data-rate="0.72">Slow</button></div><button class="big-cta in-card" data-act="echo-show">' + I.play + '<span>Show to check</span></button>';
+    else buttons = '<div class="btn-row"><button class="mini-btn" data-act="echo-play" data-id="' + it.id + '">Play once more</button></div><div class="btn-row"><button class="mini-btn good" data-act="echo-good">I said it right</button><button class="mini-btn" data-act="echo-again">Again</button></div>';
+    return shell('home',
+      '<div class="page-head"><div><small>Step ' + (echo.idx + 1) + '/' + echo.items.length + '</small><h1>Echo practice</h1><p>Listen, say it out loud, then check yourself. No mic.</p></div>' + mascot('wow', 62, ST.accessory) + '</div>' + tabs +
+      '<div class="card echo-card"><div class="card-top"><b>' + (hidden ? 'Say it now' : echo.phase === 'check' ? 'Did it match?' : 'Listen first') + '</b><small>' + (echo.good + echo.again) + ' done</small></div>' +
+        main + '<div class="say">' + esc(m.sub) + '</div>' + clue + buttons + '</div>' +
+      '<div class="soft-note">' + AUD.count + ' recordings bundled · Synthetic Tamil voice · <button class="link" data-go="#/credits">credits</button></div>');
+  }
+  function echoAdvance(again) {
+    const it = echo.items[echo.idx];
+    if (again) { echo.again++; ST.echo.again++; echo.items.push(it); }
+    else { echo.good++; ST.echo.good++; ST.daily.m.review = (ST.daily.m.review || 0) + 1; }
+    echo.idx++;
+    if (echo.idx >= echo.items.length) {
+      ST.echo[echo.stage] = ((ST.echo[echo.stage] || 0) + 10) % echoList(echo.stage).length;
+      echo.phase = 'done';
+    } else { echo.phase = 'show'; }
+    save(); render();
+    if (echo.phase === 'show') setTimeout(() => playAudio(echo.items[echo.idx].id), 160);
   }
 
   // ---------- lesson engine ----------
@@ -356,20 +443,25 @@
     if (lesson.cur.phase !== 'quiz') lesson.cur.phase = 'teach';
     render();
   }
+  function audioRow(id, kind) {
+    const stage = kind === 'letter' ? 'letters' : kind === 'word' ? 'words' : 'sentences';
+    return '<div class="audio-row"><button class="speak" data-act="play" data-id="' + id + '">' + I.sound + ' Play</button>' +
+      '<button class="speak" data-act="play" data-id="' + id + '" data-rate="0.72">Slow</button>' +
+      '<button class="link" data-act="echo-open" data-v="' + stage + '">Echo drill</button></div>';
+  }
   function teachCard(cur) {
     const it = cur.item, k = lesson.kind;
     if (k === 'letter') {
       const sub = it.con ? it.conG + ' + ' + it.vowelG + ' = ' + it.roman : (it.sound || it.roman);
       return '<div class="teach big-letter">' + esc(it.g) + '</div><div class="say">' + esc(it.roman) + '</div><p>' + esc(sub) + '</p>' +
-        (it.example ? '<p class="ex">' + esc(it.example) + ' · ' + esc(it.exEn) + '</p>' : '') +
-        '<button class="speak" data-act="speak" data-t="' + esc(it.g) + '">' + I.sound + ' Hear it <small>device voice</small></button>';
+        (it.example ? '<p class="ex">' + esc(it.example) + ' · ' + esc(it.exEn) + '</p>' : '') + audioRow(it.id, k);
     }
     if (k === 'word') {
       return '<div class="teach big-word">' + esc(it.ta) + '</div><div class="say">' + esc(it.roman) + '</div><p>' + esc(it.en) + '</p>' +
-        '<p class="ex">' + esc(it.note) + '</p><button class="speak" data-act="speak" data-t="' + esc(it.ta) + '">' + I.sound + ' Hear it <small>device voice</small></button>';
+        '<p class="ex">' + esc(it.note) + '</p>' + audioRow(it.id, k);
     }
     return '<div class="teach big-sentence">' + esc(it.ta) + '</div><div class="say">' + esc(it.roman) + '</div><p>' + esc(it.en) + '</p>' +
-      '<p class="ex">' + esc(it.note) + '</p><button class="speak" data-act="speak" data-t="' + esc(it.ta) + '">' + I.sound + ' Hear it <small>device voice</small></button>';
+      '<p class="ex">' + esc(it.note) + '</p>' + audioRow(it.id, k);
   }
   function quizCard(cur) {
     const qcur = cur;
@@ -487,6 +579,15 @@
     if (a === 'claim') return claim(btn.dataset.id);
     if (a === 'chest') return openChest();
     if (a === 'speak') return speak(btn.dataset.t);
+    if (a === 'play') return playAudio(btn.dataset.id, parseFloat(btn.dataset.rate || '1'));
+    if (a === 'echo-open') { stopAudio(); echo = makeEcho(btn.dataset.v); sfx('tap'); go('#/echo/' + btn.dataset.v); setTimeout(() => playAudio(echo.items[0].id), 200); return; }
+    if (a === 'echo-play') return playAudio(btn.dataset.id, parseFloat(btn.dataset.rate || '1'));
+    if (a === 'echo-hide') { echo.phase = 'hide'; render(); playAudio(echo.items[echo.idx].id); return; }
+    if (a === 'echo-show') { echo.phase = 'check'; sfx('tap'); render(); return; }
+    if (a === 'echo-good') { sfx('right'); buzz(18); return echoAdvance(false); }
+    if (a === 'echo-again') { sfx('wrong'); return echoAdvance(true); }
+    if (a === 'echo-more') { echo = makeEcho(echo.stage); render(); setTimeout(() => playAudio(echo.items[0].id), 160); return; }
+    if (a === 'cache-audio') { cacheAudio(); return; }
     if (a === 'got-it') { sfx('tap'); lesson.cur.phase = 'quiz'; render(); return; }
     if (a === 'next') { sfx('tap'); stepLesson(); return; }
     if (a === 'finish-go') { const nx = nextLesson(); go(nx ? '#/lesson/' + nx.id : '#/home'); return; }
@@ -520,6 +621,7 @@
   function render() {
     const r = route(); let html;
     if (r.path === 'lesson') html = lessonHTML();
+    else if (r.path === 'echo') html = echoHTML(r.arg);
     else if (r.path === 'letters') html = lettersHTML(r.arg);
     else if (r.path === 'words') html = wordsHTML();
     else if (r.path === 'talk') html = talkHTML();
@@ -540,6 +642,7 @@
   window.addEventListener('hashchange', () => {
     const r = route();
     if (r.path === 'lesson' && (!lesson || lesson.lv.id !== r.arg)) startLesson(r.arg);
+    if (r.path === 'echo' && (!echo || echo.stage !== r.arg)) echo = makeEcho(r.arg || 'letters');
     render();
   });
 
