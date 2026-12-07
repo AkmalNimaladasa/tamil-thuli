@@ -1,11 +1,11 @@
 /* Thuli service worker. Network-first for the shell, cache-first for fonts/data. */
-const V = 'thuli-v5';
+const V = 'thuli-v6';
 const SHELL = [
-  './', './index.html?v=5', './manifest.webmanifest?v=5', './css/style.css?v=5',
-  './data/alphabet.js?v=5', './data/words.js?v=5', './data/sentences.js?v=5', './data/sources.js?v=5',
-  './js/core.js?v=5', './js/app.js?v=5',
-  './audio/manifest.js?v=5',
-  './icons/icon-192.png?v=5', './icons/icon-512.png?v=5', './icons/maskable-512.png?v=5', './icons/apple-touch.png?v=5'
+  './', './index.html?v=6', './manifest.webmanifest?v=6', './css/style.css?v=6',
+  './data/alphabet.js?v=6', './data/words.js?v=6', './data/sentences.js?v=6', './data/sources.js?v=6',
+  './js/core.js?v=6', './js/app.js?v=6',
+  './audio/manifest.js?v=6',
+  './icons/icon-192.png?v=6', './icons/icon-512.png?v=6', './icons/maskable-512.png?v=6', './icons/apple-touch.png?v=6'
 ];
 
 self.addEventListener('install', e => {
@@ -26,8 +26,8 @@ self.addEventListener('fetch', e => {
   }
   if (req.mode === 'navigate') {
     e.respondWith(fetch(req).then(res => {
-      const copy = res.clone(); caches.open(V).then(c => c.put('./index.html?v=5', copy)); return res;
-    }).catch(() => caches.match('./index.html?v=5')));
+      const copy = res.clone(); caches.open(V).then(c => c.put('./index.html?v=6', copy)); return res;
+    }).catch(() => caches.match('./index.html?v=6')));
     return;
   }
   if (url.pathname.indexOf('/audio/') >= 0) {

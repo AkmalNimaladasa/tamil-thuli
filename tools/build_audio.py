@@ -55,7 +55,7 @@ for i, (kind, item_id, text) in enumerate(items, 1):
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', str(wav_path),
                         '-ar', '24000', '-ac', '1', '-b:a', '32k', str(out)], check=True)
         wav_path.unlink(missing_ok=True)
-    manifest['files'][item_id] = rel.as_posix() + '?v=5'
+    manifest['files'][item_id] = rel.as_posix() + '?v=6'
     if i % 25 == 0 or i == len(items):
         print(f'{i}/{len(items)} audio clips ({time.time()-started:.0f}s)', flush=True)
 

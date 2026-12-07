@@ -95,6 +95,13 @@
     return copy.slice(0, n);
   };
 
+  C.recordMastery = function (store, id, ok) {
+    const e = store[id] || { seen: 0, correct: 0 };
+    e.seen = (e.seen || 0) + 1;
+    if (ok) e.correct = (e.correct || 0) + 1;
+    store[id] = e;
+    return e;
+  };
   C.mastered = function (stats, id) { return !!(stats && stats[id] && stats[id].correct >= 1); };
   C.masteryCount = function (stats, ids) { return ids.filter(id => C.mastered(stats, id)).length; };
 

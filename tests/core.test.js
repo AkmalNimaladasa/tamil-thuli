@@ -62,3 +62,13 @@ test('backup and restore round-trip unicode progress', () => {
   assert.deepEqual(C.restore(code), { xp: 7, note: 'தமிழ்' });
   assert.equal(C.restore('not-a-code'), null);
 });
+
+test('recordMastery saves per-item practice so a level can unlock the next', () => {
+  assert.equal(typeof C.recordMastery, 'function');
+  const store = {};
+  C.recordMastery(store, 'u1', false);
+  assert.equal(C.mastered(store, 'u1'), false);
+  C.recordMastery(store, 'u1', true);
+  assert.equal(C.mastered(store, 'u1'), true);
+  assert.deepEqual(store.u1, { seen: 2, correct: 1 });
+});

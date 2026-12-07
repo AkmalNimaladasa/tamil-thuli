@@ -7,7 +7,7 @@
   const SD = window.THULI_SENTENCES;
   const SRC = window.THULI_SOURCES || [];
   const AUD = window.THULI_AUDIO || { files: {} };
-  const VERSION = '5';
+  const VERSION = '6';
   const KEY = 'thuli.v1';
 
   const LETTER_LEVELS = C.buildLevels(A);
@@ -509,6 +509,7 @@
   }
   function afterRank(l) { return C.levelFromXp(40 * (l - 1) * (l - 1)).rank; }
   function award(cur, ok) {
+    C.recordMastery(storeFor(lesson.kind), cur.item.id, ok);
     if (ok) {
       ST.stats.correct++; lesson.correct++; lesson.combo++; addXp(4);
       if (lesson.requeued[cur.item.id]) { delete lesson.requeued[cur.item.id]; ST.daily.m.review = (ST.daily.m.review || 0) + 1; }
